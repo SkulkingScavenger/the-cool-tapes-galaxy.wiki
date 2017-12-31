@@ -1,11 +1,11 @@
-Homeworld: <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakaas">Zakaas</a>
-Culture: <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakasi-Clans">Zakasi Clans</a>
-Thermal Regulation: endothermic regulation
-Respiration: Sulfur-dioxide + hydrocarbons
-Height: 140-160cm
-Mass: 50-60kg
+**Homeworld**: <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakaas">Zakaas</a><br>
+**Culture**: <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakasi-Clans">Zakasi Clans</a><br>
+**Thermal Regulation**: endothermic regulation<br>
+**Respiration**: Sulfur-dioxide + hydrocarbons<br>
+**Height**: 140-160cm<br>
+**Mass**: 50-60kg<br>
 
-Description:
+**Description**<br>
 Zakasi are long ratlike scavengers from the dark water planet Zakaas. Zakasi naturally produce sulfuric acid naturally during their metabolic processes and have low base PH. consequently, they have a natural tolerance for acids but are vulnerable to high alkalinity. 
 
 Due to zakaas' inhospitable surface, almost all life evolved either under the seas or in the volcanic tunnels below the crust. The amphibious predecessors of the zakasi migrated from the deep sea into the tunnels to avoid larger organisms and take advantage of the hot, energy-rich atmosphere of the tunnels. although originally the ability to metabolize sulfur-hydroxide into sulfuric acid was an opportunistic adaptation, modern zakasi are dependent on this substance and exist in a symbiotic relationship with fungi and bacteria that produce it.
