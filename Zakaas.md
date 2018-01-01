@@ -3,7 +3,7 @@
 **Surface Temperature**<br>
     Minimum: −226°F<br>
     Mean: −82°F<br>
-    Maximum: 95°F<br>
+    &nbsp;Maximum: 95°F<br>
 **Day Length** 128 earth hours
 **Year Length** 624 earth days
 **Surface Gravity**: 9.4 m/s^2<br>
