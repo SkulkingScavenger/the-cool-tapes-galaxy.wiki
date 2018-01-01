@@ -1,19 +1,19 @@
 **Radius**: 6421 km
 **Mass**: 5.46×10^24 kg
 **Surface Temperature**<br>
-    Minimum: −226°F<br>
-    Mean: −82°F<br>
-    &nbsp;Maximum: 95°F<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Minimum: −226°F<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Mean: −82°F<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Maximum: 95°F<br>
 **Day Length** 128 earth hours
 **Year Length** 624 earth days
 **Surface Gravity**: 9.4 m/s^2<br>
 **Satellites**<br>
-    Akikirri<br>
-    Varr<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Akikirri<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Varr<br>
 **Sentient Inhabitants**:<br>
-    <a href=""></a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakasi">Zakasi</a><br>
 **Political Affiliation**:<br>
-    <a href=""></a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakasi-Clans">Zakasi Clans</a><br>
 
 **Description**
 The crust of Zakaas II is primarily composed of basalt, sulfur, and liquid water. It has a weak magnetic field and its atmosphere is composed of a thin layer of sulfates and water vapor, leaving the surface exposed to heavy solar radiation. For this reason, as well as extremely low night temperatures, what little solid land is exposed to the surface is inhabited only by tiny radiation resistant extremophiles. The bulk of Zakaas' megafauna exists in the deep sea or in the tunnel networks left from ancient volcanic activity.
