@@ -1,20 +1,17 @@
 <img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakasi-wavecrawler.png" alt="zakasi boat" width="400" height="300" align="right">
 
 **Manufacturer**: <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakasi-Clans">Zakasi Clans</a><br>
-**Classification**: Stealth Cruiser<br>
-**Crew**: 30-60<br>
-**Passenger Capacity**: 300<br>
+**Classification**: Planetary Submersible<br>
+**Crew**: 40-60<br>
+**Passenger Capacity**: 600<br>
 **FTL Engine**: Zakasi Burrower (Wormhole Generator)<br>
 **Power Generator**: Hybrid Solar/Fission<br>
 **On-board Weapons Systems**<br>
-&nbsp;&nbsp;&nbsp;&nbsp;Rail cannon batteries<br>
-&nbsp;&nbsp;&nbsp;&nbsp;Radio Jammer<br>
-&nbsp;&nbsp;&nbsp;&nbsp;Warp Disruptor<br>
-&nbsp;&nbsp;&nbsp;&nbsp;Hyper-Space Jammer<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Rail harpoon launcher<br>
 &nbsp;&nbsp;&nbsp;&nbsp;EMP Cannon<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Piranha Torpedos<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Sonar Cannon<br>
 
-The Zakasi Wavecrawler is essentially a mobile battle station. It's crew consists of both technicians and warriors, both of whom may live on-board for decades. When positioned next to a star, its solar fins can power an idle vessel indefinitely, reserving it's fissibles for combat and FTL transit. 
-
-Standard Operation involves wandering between transit lanes while cloaked and ripping unsuspecting merchants from hyperspace using the vessel's warp disruptor and crippling them using an array of insidious interference devices. Once the ship is trapped, the Starcrawler unloads it's squadrons of <a>Leech-class Boarding Vessels</a> to board the target and eliminate any remaining resistance. 
+The Zakasi Wavecrawler is a self-sufficient floating city endlessly wandering the sunless depths of zakaas' seas. By day the ship breaches to absorb the solar radiation of Zakaas' sun and recharge its batteries. By night it sinks back below the sea  
 
 <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Ships">Back to Ships Home</a>
