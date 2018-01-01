@@ -20,3 +20,7 @@ The crust of Zakaas II is primarily composed of basalt, sulfur, and liquid water
 
 The sea floor is chemically and volcanically active, and is home to huge forests of phosphorescent chemosynthetes, as well as other things. Due to the distance from the sun and the hazardous nature of the surface, the deep sea contributes more energy to the global ecology than photosynthetic surface algae. However, the most important inhabitants of the planet, the interstellar Zakasi, emerged neither on the surface, nor in the deep sea, but in the hollow continents, from an ecology driven by subterranean chemosynthetic slimes and fungi. 
 
+
+<a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Planets">Back to Planets Home</a>
+
+
