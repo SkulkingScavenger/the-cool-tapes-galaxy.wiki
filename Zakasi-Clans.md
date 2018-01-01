@@ -17,6 +17,6 @@ Zakasi language incorporates radio emissions and high-frequency vocalizations no
 
 **Religion**<br>
 Zakaasi revere a repulsive deity known as the Maggot of the Deep. It was once believed the Maggot created Zakaas and the Zakasi before crawling into the core to begin its metamorphosis, fed by the psychic trauma of the dying inhabitants of the planet until it emerges to destroy the universe at the end of time. 
-More modern theories are divided between the notions that the maggot is an ascended grognardian somehow imprisoned below the sea and the belief that the maggot was only ever an analogy for a beast of a much larger scale and menace.
+More modern theories are divided between the notions that the maggot is an ascended <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Grognardians">grognardian</a> somehow imprisoned below the sea and the belief that the maggot was only ever an analogy for a beast of a much larger scale and menace.
 
 <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Interstellar-Civilizations">Back to Civilizations Home</a>
