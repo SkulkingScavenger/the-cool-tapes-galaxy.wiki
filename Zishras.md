@@ -1,6 +1,3 @@
-<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zishras.png" alt="zishras" height="350" width="350" align="right">
-![zishras](https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zishras.png)
-
 **Homeworld**: Unknown<br>
 **Culture**: Solitary<br>
 **Thermal Regulation**: ectotherm<br>
