@@ -12,3 +12,5 @@
 &nbsp;&nbsp;&nbsp;&nbsp;EMP Cannon<br>
 
 <img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakasi-starship-schematic.png" alt="zakasi starship" width="400" height="300" align="right">
+
+<a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Ships">Back to Ships Home</a>
