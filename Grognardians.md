@@ -1,3 +1,11 @@
+**Homeworld**: <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Grognarius">Grognarius</a><br>
+**Culture**: <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Grognardian-Empire">Grognardian Empire</a><br>
+**Thermal Regulation**: gigantotherm<br>
+**Respiration**: oxygen<br>
+**Height**: 120-140cm<br>
+**Mass**: 140-240kg<br>
+**Voice**: Jabba the Hutt<br>
+
 The Grognarians are a race of katana-wielding warriors hailing from the distant worlds of the Fedorus Cluster. They are immensely stubborn and wary of the unfamiliar, and as a result many other civilizations regard them as backwards or uncouth. 
 
 Originating in cold mountains of Grognarius prime, Evolving their thick, insulated hides and great manes to help protect them from the frigid temperatures. Even so, they preferred to live deep underground, occasionally venturing out to drink the mineral-dense moisture that coalesced on the slopes. It was deep within the mountains that the grognarians developed their sacred communication methods, unchanged for over a hundred million years.
