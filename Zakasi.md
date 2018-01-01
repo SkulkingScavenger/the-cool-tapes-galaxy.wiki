@@ -1,4 +1,4 @@
-<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/space-zakasi.png" alt="zakasi" float="left" height="300" width="300">
+<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/space-zakasi.png" alt="zakasi" style="float:right;" height="300" width="300">
 
 **Homeworld**: <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakaas">Zakaas</a><br>
 **Culture**: <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakasi-Clans">Zakasi Clans</a><br>
