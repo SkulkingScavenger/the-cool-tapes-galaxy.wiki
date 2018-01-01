@@ -13,6 +13,8 @@ Zakasi are long ratlike scavengers from the dark water planet Zakaas. Zakasi nat
 
 Due to zakaas' inhospitable surface, almost all life evolved either under the seas or in the volcanic tunnels below the crust. The amphibious predecessors of the zakasi migrated from the deep sea into the tunnels to avoid larger organisms and take advantage of the hot, energy-rich atmosphere of the tunnels. although originally the ability to metabolize sulfur-hydroxide into sulfuric acid was an opportunistic adaptation, modern zakasi are dependent on this substance and exist in a symbiotic relationship with fungi and bacteria that produce it.
 
+<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakasi-armor.png" alt="zakasi"  height="300" width="300" align="left">
+
 By the time the zakasi evolved to their present form, they had entirely lost their eyes. To compensate, Zakasi navigate by a combination of echolocation and radiolocation. As the zakasi have moved away from aquatic lifestyles, the latter has become more sophisticated while the former has atrophied. the sonic clicks used for echolocation are produced using the same vocal organs used for communication. The radiolocation system uses microwaves emitted from an organ in the skull, similar to a vacuum tube. both echolocation and radiolocation use their large batlike ears and special pressure/heat sensitive hairs to receive signals. In addition, Zakasi can detect heat, electrical fields and pressure changes in their immediate area. 
 
 relatively high gravity and scarce resources favored stringy, low-density bodies and ambush predation or scavenging, and the zakasi were no exceptions. 
