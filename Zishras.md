@@ -1,4 +1,4 @@
-<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/space-zakasi.png">
+<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zishras.png">
 
 **Homeworld**: Unknown<br>
 **Culture**: Solitary<br>
