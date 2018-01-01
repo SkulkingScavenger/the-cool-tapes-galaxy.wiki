@@ -12,6 +12,6 @@ Originating in cold mountains of Grognarius prime, The grognarians evolved thick
 
 Grognarians wear their beards proudly and consider it dishonorable to shave. Their leaders, the graybeards, are almost completely immobilized by their stupendous foliage. 
 
-Grognarian agriculture is founded on small, orange, fingerlike tubers that grow from pools of fermenting grog-milk. These _chi'tau_ are ground into a flour and sintered with precious metals to create the _Dorr'i'tau_, the basic unit of grognarian currency.
+Grognarian agriculture is founded on small, orange, fingerlike tubers grown in pools of fermenting grog-milk. These _chi'tau_ are ground into a flour and sintered with precious metals to create the _Dorr'i'tau_, the basic unit of grognarian currency.
 
 <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Interstellar-Civilizations">Back to Civilizations Home</a>
