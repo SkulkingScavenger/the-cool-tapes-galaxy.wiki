@@ -17,3 +17,6 @@ relatively high gravity and scarce resources favored stringy, low-density bodies
 
 **Psychology**<br>
 Zakasi are clever and frequently competent, yet cowardly, lazy, and opportunistic. Moreover, they are known for their sarcastic and trollish personalities. Their natural societies, needless to say, are fractious, squabbling, and treacherous at best.
+
+
+<a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Species">Back to Species Home</a>
