@@ -6,7 +6,7 @@ The <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zak
 
 The skrirr are typically formed around a self-sufficient "hideout" rather than genetic-similarity, and zakasi culture encourages spawnlings to join and leave several clans before settling down. This helps to maintain genetic diversity within small clans and offsets the zakasi tendency towards isolation. However, if this tradition has done anything to prevent constant inter-clan griefing it is not particularly noticeable. 
 
-While in the past the Skrirr were relegated to subterranean warrens, as zakasi technology has improved, hideouts have become more mobile. Zakasi Wavecrawlers (_Zirakirriz_) are city-sized submersible craft that wander the seas of Zakaas, and more recently Starcrawler spacecraft (_Yahikirriz_) have brought the zakasi menace into interstellar space. These devices are typically powered by a combination of fission generators and photon collectors. 
+While in the past the Skrirr were relegated to subterranean warrens, as zakasi technology has improved, hideouts have become more mobile. <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakasi-Wavecrawler">Zakasi Wavecrawlers</a> (_Zirakirriz_) are city-sized submersible craft that wander the seas of Zakaas, and more recently <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakasi-Starcrawler">Starcrawler</a> spacecraft (_Yahikirriz_) have brought the zakasi menace into interstellar space. These devices are typically powered by a combination of fission generators and photon collectors. 
 
 <img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakaas-city.png" alt="zakaas city"  height="300" width="400" align="left">
 
