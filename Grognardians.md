@@ -1,5 +1,5 @@
-**Homeworld**: <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Grognarius">Grognarius</a><br>
-**Culture**: <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Grognardian-Empire">Grognardian Empire</a><br>
+**Homeworld**: <i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Grognarius">Grognarius</i><br>
+**Culture**: <i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Grognardian-Empire">Grognardian Empire</i><br>
 **Thermal Regulation**: gigantotherm<br>
 **Respiration**: oxygen<br>
 **Height**: 120-140cm<br>
