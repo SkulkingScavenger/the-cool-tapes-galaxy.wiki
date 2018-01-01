@@ -4,7 +4,6 @@
 **Classification**: Planetary Submersible<br>
 **Crew**: 40-60<br>
 **Passenger Capacity**: 600<br>
-**FTL Engine**: Zakasi Burrower (Wormhole Generator)<br>
 **Power Generator**: Hybrid Solar/Fission<br>
 **On-board Weapons Systems**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Rail harpoon launcher<br>
