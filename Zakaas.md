@@ -1,0 +1,22 @@
+**Radius**: 6421 km
+**Mass**: 5.46×10^24 kg
+**Surface Temperature**<br>
+    Minimum: −226°F<br>
+    Mean: −82°F<br>
+    Maximum: 95°F<br>
+**Day Length** 128 earth hours
+**Year Length** 624 earth days
+**Surface Gravity**: 9.4 m/s^2<br>
+**Satellites**<br>
+    Akikirri<br>
+    Varr<br>
+**Sentient Inhabitants**:<br>
+    <a href=""></a><br>
+**Political Affiliation**:<br>
+    <a href=""></a><br>
+
+**Description**
+The crust of Zakaas II is primarily composed of basalt, sulfur, and liquid water. It has a weak magnetic field and its atmosphere is composed of a thin layer of sulfates and water vapor, leaving the surface exposed to heavy solar radiation. For this reason, as well as extremely low night temperatures, what little solid land is exposed to the surface is inhabited only by tiny radiation resistant extremophiles. The bulk of Zakaas' megafauna exists in the deep sea or in the tunnel networks left from ancient volcanic activity.
+
+The sea floor is chemically and volcanically active, and is home to huge forests of phosphorescent chemosynthetes, as well as other things. Due to the distance from the sun and the hazardous nature of the surface, the deep sea contributes more energy to the global ecology than photosynthetic surface algae. However, the most important inhabitants of the planet, the interstellar Zakasi, emerged neither on the surface, nor in the deep sea, but in the hollow continents, from an ecology driven by subterranean chemosynthetic slimes and fungi. 
+
