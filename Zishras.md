@@ -1,4 +1,4 @@
-<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zishras.png" alt="zishras"  height="300" width="300" align="right">
+<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zishras.png" alt="zishras" height="300" width="300" align="right">
 
 **Homeworld**: Unknown<br>
 **Culture**: Solitary<br>
