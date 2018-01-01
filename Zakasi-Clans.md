@@ -8,8 +8,10 @@ The skrirr are typically formed around a self-sufficient "hideout" rather than g
 
 While in the past the Skrirr were relegated to subterranean warrens, as zakasi technology has improved, hideouts have become more mobile. Zakasi Wavecrawlers (_Zirakirriz_) are city-sized submersible craft that wander the seas of Zakaas, and more recently Starcrawler spacecraft (_Yahikirriz_) have brought the zakasi menace into interstellar space. These devices are typically powered by a combination of fission generators and photon collectors. 
 
+Most Skrirr are led by a supreme autocrat, who appoints officers, delegates tasks and grants privileges as needed to keep the operation running. Zakasi Culture has no official, universal titles. Rather, each autocrat assumes the most impressive title that he can convince his troops to ever actually use. Supreme Dictator (_Shaishikirri_) and Ultimate Warlord (_Yahavarshaik_) are popular, but still make up only a fraction. The greatest and most feared warlords may precede their title with two or even three adjectives, though to this day the Legendary Galactic Thrice-Greatest God-Slaying President skrizzirrak holds the record.
+
 **Language**<br>
-Zakasi language incorporates radio emissions and high-frequency vocalizations normally undetectable by humans without aid. the remainder consists of donald duck noises.
+Zakasi language incorporates radio emissions and high-frequency vocalizations normally undetectable by humans without aid. The remainder consists of Donald Duck noises.
 
 **Religion**<br>
 Zakaasi revere a repulsive deity known as the Maggot of the Deep. It was once believed the Maggot created Zakaas and the Zakasi before crawling into the core to begin its metamorphosis, fed by the psychic trauma of the dying inhabitants of the planet until it emerges to destroy the universe at the end of time. 
