@@ -27,7 +27,8 @@ The precursor to the starcrawler were unmanned satellites modified to retrieve h
 
 The Hyperspace Burrower uses intense bursts of energy to rapidly create and destroy antimatter within a hyper-gravitational field, creating bubble-like distortions in space-time. By directing these distortions, the device burrows through hyperspace, leaving a usable wormhole. while the destination is predictable (within less than a lightyear under ideal circumstances) , it is difficult to control, and the greater the distance, the more difficult it is to predict exact coordinates. If the ship remains in the wormhole for too long, there is a possibility of spatial-temporal collapse, from which either escape or survival is virtually impossible. for this reason the burrower is most frequently used for short jumps (1-5 lightyears apart) in dead-space, with more conventional, safer methods of transit being used once the general destination has been reached. Furthermore, repeated use of the burrower is fuel intense, and for a vessel that must remain self-sufficient, this is a serious concern. Thus the device is used with care. 
 
-<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakasi-starship-schematic.png" alt="zakasi starship schematic" width="400" height="300" align="left">
-
 
 <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Ships">Back to Ships Home</a>
+
+<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakasi-starship-schematic.png" alt="zakasi starship schematic" width="800" height="600" align="left">
+
