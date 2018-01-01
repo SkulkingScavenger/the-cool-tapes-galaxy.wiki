@@ -4,6 +4,7 @@
 **Respiration**: Sulfur-dioxide + hydrocarbons<br>
 **Height**: 140-160cm<br>
 **Mass**: 50-60kg<br>
+**Voice**: Donald Duck<br>
 
 **Physiology**<br>
 Zakasi are long ratlike scavengers from the dark water planet Zakaas. Zakasi naturally produce sulfuric acid naturally during their metabolic processes and have low base PH. consequently, they have a natural tolerance for acids but are vulnerable to high alkalinity. 
