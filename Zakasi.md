@@ -1,4 +1,4 @@
-<div style="float:right;">
+<div style="float:right; color:red">bug
 <img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/space-zakasi.png" alt="zakasi"  height="300" width="300">
 </div>
 **Homeworld**: <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakaas">Zakaas</a><br>
