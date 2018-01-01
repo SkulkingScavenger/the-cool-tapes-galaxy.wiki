@@ -17,3 +17,6 @@ When his starship was destroyed by revolting minions, these replicas became auto
 There are now many zishras, as each copy was loathe to risk the extinction of the True Zishra Thought Pattern, and continued to zishratize multiple thralls before being inevitably assassinated. 
 
 Although all zishras refer to themselves as Zishra or, if more specificity is demanded, 'The Real Zishra', they grudgingly allow others to refer to them by more distinct nicknames or titles.
+
+
+<a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Species">Back to Species Home</a>
