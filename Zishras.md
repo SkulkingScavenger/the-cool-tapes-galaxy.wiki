@@ -1,4 +1,4 @@
-![zishras](https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zishras.png)
+![zishras](https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakaas-seabeast.png)
 
 **Homeworld**: Unknown<br>
 **Culture**: Solitary<br>
