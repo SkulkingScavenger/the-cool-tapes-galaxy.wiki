@@ -11,4 +11,4 @@ Radio Jammer<br>
 Hyper-Space Jammer<br>
 EMP Cannon<br>
 
-<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakasi-starship-schematics.png" alt="zakasi starship" width="400" height="300" align="right">
+<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakasi-starship-schematic.png" alt="zakasi starship" width="400" height="300" align="right">
