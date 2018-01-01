@@ -21,5 +21,7 @@ The Zakasi Starcrawler is essentially a mobile battle station. It's crew consist
 
 Standard Operation involves wandering between transit lanes while cloaked and ripping unsuspecting merchants from hyperspace using the vessel's warp disruptor and crippling them using an array of insidious interference devices. Once the ship is trapped, the Starcrawler unloads it's squadrons of <a>Leech-class Boarding Vessels</a> to board the target and eliminate any remaining resistance. 
 
-<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakasi-starship-schematic.png" alt="zakasi starship" width="400" height="300" align="left">
+<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakasi-starship-schematic.png" alt="zakasi starship schematic" width="400" height="300" align="left">
+
+<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakasi-starship-interior.png" alt="zakasi starship interior" width="400" height="300" align="right">
 <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Ships">Back to Ships Home</a>
