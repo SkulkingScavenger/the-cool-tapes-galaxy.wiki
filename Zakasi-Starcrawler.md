@@ -16,7 +16,7 @@
 
 The Zakasi Starcrawler is essentially a mobile battle station. It's crew consists of both technicians and warriors, both of whom may live on-board for decades. When positioned next to a star, its solar fins can power an idle vessel indefinitely, reserving it's fissibles for combat and FTL transit. 
 
-<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakasi-starship-battle.png" alt="zakasi starship" width="400" height="300" align="left">
+<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakasi-space-battle.png" alt="zakasi starship" width="400" height="300" align="left">
 
 Standard Operation involves wandering between transit lanes while cloaked and ripping unsuspecting merchants from hyperspace using the vessel's warp disruptor and crippling them using an array of insidious interference devices. Once the ship is trapped, the Starcrawler unloads it's squadrons of <a>Leech-class Boarding Vessels</a> to board the target and eliminate any remaining resistance. 
 
