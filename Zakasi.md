@@ -1,6 +1,4 @@
-<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/space-zakasi.png" alt="zakasi"  height="300" width="300">
-
-![zakasi](https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/space-zakasi.png =300x300)
+<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/space-zakasi.png" alt="zakasi"  height="300" width="300" align="left">
 
 **Homeworld**: <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakaas">Zakaas</a><br>
 **Culture**: <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakasi-Clans">Zakasi Clans</a><br>
