@@ -1,4 +1,8 @@
 A list of sentient/pseudo-sentient/generally-interesting species known to inhabit the cool tapes galaxy
 <ul>
 <li><a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakasi">Zakasi</a></li>
+<li><a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Pizza-Buddies">Pizza Buddies</a></li>
+<li><a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Grognardians">Grognardians</a></li>
+<li><a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Herringers">Herringers</a></li>
+<li><a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zishras">Zishras</a></li>
 </ul>
