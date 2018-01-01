@@ -1,7 +1,7 @@
 **Homeworld**: <i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Vidraxas">Vidraxas</i><br>
 **Culture**: <i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Skobble-Federation">Skobble Federation</i><br>
 **Thermal Regulation**: endotherm<br>
-**Respiration**: phosphor<br>
+**Respiration**: phosgene<br>
 **Height**: 80-90cm<br>
 **Mass**: 50-60kg<br>
 **Voice**: The Chipmunks<br>
