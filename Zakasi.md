@@ -5,7 +5,7 @@
 **Height**: 140-160cm<br>
 **Mass**: 50-60kg<br>
 
-**Description**<br>
+**Physiology**<br>
 Zakasi are long ratlike scavengers from the dark water planet Zakaas. Zakasi naturally produce sulfuric acid naturally during their metabolic processes and have low base PH. consequently, they have a natural tolerance for acids but are vulnerable to high alkalinity. 
 
 Due to zakaas' inhospitable surface, almost all life evolved either under the seas or in the volcanic tunnels below the crust. The amphibious predecessors of the zakasi migrated from the deep sea into the tunnels to avoid larger organisms and take advantage of the hot, energy-rich atmosphere of the tunnels. although originally the ability to metabolize sulfur-hydroxide into sulfuric acid was an opportunistic adaptation, modern zakasi are dependent on this substance and exist in a symbiotic relationship with fungi and bacteria that produce it.
@@ -14,5 +14,5 @@ By the time the zakasi evolved to their present form, they had entirely lost the
 
 relatively high gravity and scarce resources favored stringy, low-density bodies and ambush predation or scavenging, and the zakasi were no exceptions. 
 
-**Personality**
-Zakasi are clever and frequently competent, yet cowardly and lazy. Moreover, they are known for their sarcastic and trollish personalities. Their natural societies, needless to say, are fractious, squabbling, and opportunistic at best.
+**Psychology**<br>
+Zakasi are clever and frequently competent, yet cowardly, lazy, and opportunistic. Moreover, they are known for their sarcastic and trollish personalities. Their natural societies, needless to say, are fractious, squabbling, and treacherous at best.
