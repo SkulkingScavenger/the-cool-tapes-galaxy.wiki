@@ -12,6 +12,8 @@
 &nbsp;&nbsp;&nbsp;&nbsp;Piranha Torpedos<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Sonar Cannon<br>
 
-The Zakasi Wavecrawler is a self-sufficient floating city endlessly wandering the sunless depths of zakaas' seas. By day the ship breaches to absorb the solar radiation of Zakaas' sun and recharge its batteries. By night it sinks back below the sea  
+The Zakasi Wavecrawler is a self-sufficient floating city endlessly wandering the sunless depths of zakaas' seas. By day the ship breaches to absorb the solar radiation of Zakaas' sun and recharge its batteries. By night it sinks back below the sea to collect materials from the sea-floor.
+
+Zakaas is home to extremely dangerous wildlife, not the least of which are rival Zakasi and their rival ships, and wavecrawlers travel heavily armed.
 
 <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Ships">Back to Ships Home</a>
