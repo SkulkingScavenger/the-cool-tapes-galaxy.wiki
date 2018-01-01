@@ -2,8 +2,8 @@
 
 **Homeworld**: <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakaas">Zakaas</a><br>
 **Culture**: <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakasi-Clans">Zakasi Clans</a><br>
-**Thermal Regulation**: endothermic regulation<br>
-**Respiration**: Sulfur-dioxide + hydrocarbons<br>
+**Thermal Regulation**: endotherm<br>
+**Respiration**: Sulfur-dioxide<br>
 **Height**: 140-160cm<br>
 **Mass**: 50-60kg<br>
 **Voice**: Donald Duck<br>
