@@ -1,7 +1,7 @@
-<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zishras.png" alt="zakaas"  height="300" width="300" align="right">
+<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zishras.png" alt="zishras"  height="300" width="300" align="right">
 
-**Homeworld**: Unknown
-**Culture**: Solitary
+**Homeworld**: Unknown<br>
+**Culture**: Solitary<br>
 **Thermal Regulation**: ectotherm<br>
 **Respiration**: Ammonia<br>
 **Height**: 134cm<br>
