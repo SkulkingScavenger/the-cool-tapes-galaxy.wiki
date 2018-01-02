@@ -1,5 +1,4 @@
-Welcome to the the-cool-tapes-galaxy wiki
-
+**Welcome to the the-cool-tapes-galaxy wiki**<br>
 The most important section is the <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Lore-Home">Lore</a> section. Everything else is peripheral.
 
 Use the To-Do list to request actual mechanics for the game, or look for suggestions if you're a coder. 
