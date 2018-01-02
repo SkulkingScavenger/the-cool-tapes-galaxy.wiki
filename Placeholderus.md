@@ -6,6 +6,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;Minimum: −326°F<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Mean: −248°F<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Maximum: -195°F<br>
+**Surface Pressure:** 460.983 kPa<br>
 **Day Length** 254 earth hours<br>
 **Year Length** 1896 earth days<br>
 **Surface Gravity**: 10.2 m/s^2<br>
