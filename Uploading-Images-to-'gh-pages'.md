@@ -25,7 +25,7 @@ NOTE: The following instructions use terminal commands. If you're using a GUI cl
 3. add your pictures to the `content` folder as above<br>
 4. push your changes<br>
 `git add .`<br>
-`git commit -m "a short description of what you changed"`<br>
+`git commit -m "your commit message here"`<br>
 `git push`<br>
 
 once github has finished processing (may take a few minutes) your picture will be available at<br>
