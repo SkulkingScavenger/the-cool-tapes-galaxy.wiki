@@ -17,4 +17,4 @@ However, though modern skobble entirely deny that they had ever been subordinate
 
 The skobble's continuing obsession with a species they claim has never existed mystifies races who have come into contact with them. Not least of all the surviving vidrax, who had entirely forgotten the skobble in the intervening millenia since their departure, and wonder vaguely at the amusing linguistic coincidences involved. 
 
-<a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Interstellar-Civilizations">Back to Civilizations Home</a>
+<a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Species">Back to Species Home</a>
