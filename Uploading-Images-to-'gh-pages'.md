@@ -6,7 +6,7 @@ request permission from me at SkulkingScavenger@gmail.com (be sure to include yo
 If you have not already cloned the repository:<br>
 1. open up terminal (or the git client of your choice) and navigate to the directory you want to keep the project in<br>
 2. clone the repository<br>
-in terminal: `git clone https://github.com/SkulkingScavenger/the-cool-tapes-galaxy.git`<br>
+`git clone https://github.com/SkulkingScavenger/the-cool-tapes-galaxy.git`<br>
 3. checkout the "gh-pages" branch<br>
 `git checkout gh-pages`<br>
 4. add your pictures to the `content` folder. There should be a bunch of .pngs there already<br>
