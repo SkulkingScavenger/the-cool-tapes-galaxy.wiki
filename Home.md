@@ -2,10 +2,8 @@ Welcome to the the-cool-tapes-galaxy wiki
 
 Put text-based work here.
 
-The most important section is the <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Lore">Lore</a> section. Everything else is residual
+The most important section is the <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Lore-Home">Lore</a> section. Everything else is residual
 
 If you want to add images, you can use the markdown method in the editor or HTML. HTML is required for advanced formatting options like resizing and aligning. The wiki does not actually host images, (there's no way to upload stuff directly to the wiki) so you will need to host your pictures before you can reference them in the wiki.
 
-If you don't have a better way of hosting things, you can always use the gh-pages branch. Unfortunately, there isn't a smooth or simple way of doing this. Read <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Uploading-Images-to-'gh-pages'">these instructions</a> on how to do this
-
-If this seems intimidating or you just don't have time for it, feel free to email your picture to SkulkingScavenger@gmail.com and I'll deal with it when I have time. 
+If you don't have a better way of hosting things, you can always use the **project gh-pages**. Unfortunately, there isn't a smooth or simple way of doing this. Read <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Uploading-Images-to-'gh-pages'">these instructions</a> on how to do this. If these seem intimidating or you just don't want to deal with it, feel free to email your pictures to SkulkingScavenger@gmail.com and I'll upload them when I have time. 
