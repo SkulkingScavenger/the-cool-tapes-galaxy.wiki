@@ -24,7 +24,7 @@ NOTE: The following instructions use terminal commands. If you're using a GUI cl
 `git checkout gh-pages`<br>
 3. add your pictures to the `content` folder as above<br>
 4. push your changes<br>
-`git add .` (don't forget the period and exact spacing. its git shorthand for 'all')<br>
+`git add .`<br>
 `git commit -m "a short description of what you changed"`<br>
 `git push`<br>
 
