@@ -18,12 +18,14 @@
 &nbsp;&nbsp;&nbsp;&nbsp;<i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakasi-Clans">Unknown</i><br>
 
 **Description**<br>
-The crust of Placeholderus VIII is composed mostly of hydrogen, oxygen, and water. However, the crust also contains substantial quantities of heavy metals from the platinum group deposited by meteorites. Of these last, ruthenium has come to play an important part in the biochemical processes of native creatures, due to its importance as a catalyst in metabolizing hydrogen compounds. hydrogen and oxygen are found in all major phase states, forming the atmosphere, crust, and oceans. most of the planet's surface water exists as ice due to extremely cold temperatures, although many organisms reach internal temperatures high enough to melt it, and in which state it is used for certain metabolic processes. 
+Placeholderus VIII lies at the edge of the Placeholderus star system, but is much less massive than it's neighbors. It's location, mass and composition place it in a border region between the rocky planets of the inner star system and it's ice giant neighbors. Its atmosphere has a relative thickness comparable to other planets of the outer star system, but its overall low mass/volume ratio means it's surface gravity remains similar to the inner planets. 
+
+The planet's crust is composed mostly of hydrogen, oxygen, and water, but also contains substantial quantities of heavy metals from the platinum group deposited by meteorites. Of these last, ruthenium is notable as having come to play an important part in the biochemical processes of native creatures, due to its role as a catalyst in metabolizing hydrogen compounds. hydrogen and oxygen are found in all major phase states, forming the atmosphere, crust, and oceans. most of the planet's surface water exists as ice due to extremely cold temperatures, although many organisms reach internal temperatures high enough to melt it, and in which state it is used for certain metabolic processes. 
 
 <img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/koldor-chromewurm.png" alt="koldor chrome-wurm"  height="300" width="400" align="left">
 
 **Evolutionary History**<br>
-Despite Placeholderus' extreme cold and gravitational pressure, the abundance of chemical energy in the form of liquid hydrogen and oxygen, as well as chemically valuable catalysts has allowed many organisms to thrive in the otherwise harsh environment. 
+Despite Placeholderus' extreme cold and atmospheric pressure, the abundance of chemical energy in the form of liquid hydrogen and oxygen, as well as chemically valuable catalysts has allowed many organisms to thrive in the otherwise harsh environment. 
 
 Some of the earliest lifeforms consisted primarily of bacteria-like microorganisms who used controlled hydrogen explosions to achieve motion, using the excess force to propel themselves through the oceans, while protecting themselves with shells of chrome and other non-reactive elements. As creatures became larger, the ability to exploit these volatile substances remained key, as did the ability to survive near-constant contact with them. 
 
