@@ -1,3 +1,11 @@
 Welcome to the the-cool-tapes-galaxy wiki
 
-Put text type work here
+Put text-based work here.
+
+The most important section is the <a>Lore</a> section. Everything else is residual
+
+If you want to add images, you can use the markdown method in the editor or HTML. HTML is required for advanced formatting options like resizing and aligning. The wiki does not actually host images, (there's no way to upload stuff directly to the wiki) so you will need to host your pictures before you can reference them in the wiki.
+
+If you don't have a better way of hosting things, you can always use the gh-pages branch. Unfortunately, there isn't a smooth or simple way of doing this. you will need to create a github account and editing rights. if you have those, clone the repository, checkout the `gh-pages` branch and add your pictures to the `content` folder with the others, and push your changes. 
+
+If this seems intimidating or you just don't have time for it, feel free to email your picture to SkulkingScavenger@gmail.com and I'll deal with it when I have time. 
