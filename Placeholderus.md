@@ -21,7 +21,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;<i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakasi-Clans">Unknown</i><br>
 
 **Description**
-The crust of Koldor VIII is composed mostly of hydrogen, oxygen, and water. However, the crust also contains substantial quantities of heavy metals from the platinum group deposited by meteorites. Of these last, ruthenium has come to play an important part in the biochemical processes of native creatures, due to its importance as a catalyst in metabolizing hydrogen compounds. hydrogen and oxygen are found in all major phase states, forming the atmosphere, crust, and oceans. most of the planet's surface water exists of ice due to extremely cold temperatures, although many organisms reach internal temperatures high enough to melt it, and in which state it is used for certain metabolic processes. 
+The crust of Placeholderus VIII is composed mostly of hydrogen, oxygen, and water. However, the crust also contains substantial quantities of heavy metals from the platinum group deposited by meteorites. Of these last, ruthenium has come to play an important part in the biochemical processes of native creatures, due to its importance as a catalyst in metabolizing hydrogen compounds. hydrogen and oxygen are found in all major phase states, forming the atmosphere, crust, and oceans. most of the planet's surface water exists of ice due to extremely cold temperatures, although many organisms reach internal temperatures high enough to melt it, and in which state it is used for certain metabolic processes. 
 
 <img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/koldor-chromewurm.png" alt="koldor chrome-wurm"  height="300" width="400" align="left">
 
