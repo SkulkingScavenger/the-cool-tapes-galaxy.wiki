@@ -1,3 +1,5 @@
+<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/grognardian.png" alt="grognardian"  height="300" width="300" align="right">
+
 **Homeworld**: <i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Grognarius">Grognarius</i><br>
 **Culture**: <i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Grognardian-Empire">Grognardian Empire</i><br>
 **Thermal Regulation**: gigantotherm<br>
