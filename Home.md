@@ -4,7 +4,7 @@ Put text-based work here.
 
 The most important section is the <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Lore-Home">Lore</a> section. Everything else is residual
 
- ###Adding Images###
+### Adding Images
 If you want to add images, you can use the markdown method in the editor or HTML. HTML is required for advanced formatting options like resizing and aligning. 
 
 The wiki does not actually host images, (there's no way to upload stuff directly to the wiki) so you will need to host your pictures before you can reference them in the wiki.
