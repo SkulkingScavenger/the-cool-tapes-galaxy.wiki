@@ -1,7 +1,7 @@
 <img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/koldor.png" alt="koldor"  height="300" width="300" align="right">
 
-**Radius**: 12,883 km
-**Mass**: 8.59×10^24 kg
+**Radius**: 12,883 km<br>
+**Mass**: 8.59×10^24 kg<br>
 **Surface Temperature**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Minimum: −326°F<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Mean: −248°F<br>
