@@ -1,14 +1,14 @@
 <img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/koldor.png" alt="koldor"  height="300" width="300" align="right">
 
 **Radius**: 12,883 km<br>
-**Mass**: 8.59×10^24 kg<br>
+**Mass**: 6.59×10^24 kg<br>
 **Surface Temperature**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Minimum: −326°F<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Mean: −248°F<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Maximum: -195°F<br>
 **Day Length** 254 earth hours<br>
 **Year Length** 1896 earth days<br>
-**Surface Gravity**: 16.8 m/s^2<br>
+**Surface Gravity**: 10.2 m/s^2<br>
 **Satellites**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Kuu<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Luurak<br>
