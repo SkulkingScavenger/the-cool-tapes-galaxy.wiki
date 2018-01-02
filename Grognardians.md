@@ -10,7 +10,7 @@
 
 The Grognarians are a race of katana-wielding warriors hailing from the distant worlds of the Fedorus Cluster. They are immensely stubborn and wary of the unfamiliar, and as a result many other civilizations regard them as backwards or uncouth.
 
-Originating in cold mountains of Grognarius prime, The grognarians evolved thick, insulated hides and great manes to help protect them from the frigid temperatures. Even so, they preferred to live deep underground, occasionally venturing out to drink the mineral-dense moisture that coalesced on the slopes. It was deep within the mountains that the grognarians developed their sacred communication methods, unchanged for over a hundred million years.
+Originating in the cold mountains of Grognarius prime, The grognarians evolved thick, insulated hides and great manes to help protect them from the frigid temperatures. Even so, they preferred to live deep underground, occasionally venturing out to drink the mineral-dense moisture that coalesced on the slopes. It was deep within the mountains that the grognarians developed their sacred communication methods, unchanged for over a hundred million years.
 
 Grognarians wear their beards proudly and consider it dishonorable to shave. Their leaders, the graybeards, are almost completely immobilized by their stupendous foliage. 
 
