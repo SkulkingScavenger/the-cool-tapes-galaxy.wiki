@@ -1,4 +1,4 @@
-### Table of Contents
+**Post lore stuff here so we don't forget it**<br>
 <dl>
   <dt><a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Galaxy-Info">Galaxy Info</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Interstellar-Civilizations">Interstellar Civilizations</a></dt>
@@ -9,4 +9,3 @@
   <dt><a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Technologies">Technologies</a></dt>
 </dl>
 
-Post lore stuff here so we don't forget it
