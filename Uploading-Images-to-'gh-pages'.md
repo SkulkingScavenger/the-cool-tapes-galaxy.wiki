@@ -1,6 +1,6 @@
 you will need git, a github account and editing rights. If you have those, proceed. If not, you can...<br> 
-download git for free <a href="">here</a><br>
-create an account <a href="">here</a><br>
+download git for free <a href="https://git-scm.com/downloads">here</a><br>
+create an account <a href="https://github.com/join?source=header-home">here</a><br>
 request permission from me at SkulkingScavenger@gmail.com (be sure to include your correctly spelled github username)<br>
 
 NOTE: following instructions use terminal commands. If using a client, use their recommended method instead. All you need to change is the `content` folder on the `gh-pages` branch
