@@ -3,7 +3,7 @@ download git for free <a href="https://git-scm.com/downloads">here</a><br>
 create an account <a href="https://github.com/join?source=header-home">here</a><br>
 request permission from me at SkulkingScavenger@gmail.com (be sure to include your correctly spelled github username)<br>
 
-NOTE: following instructions use terminal commands. If using a client, use their recommended method instead. All you need to change is the `content` folder on the `gh-pages` branch
+NOTE: The following instructions use terminal commands. If you're using a GUI client, use its method instead of the terminal command for each step. All you should need to change is the `content` folder on the `gh-pages` branch
 
 <b>If you have not already cloned the repository:</b><br>
 1. Open up terminal (or git bash if you chose to install it) and navigate to the directory you want to keep the project in.<br>
