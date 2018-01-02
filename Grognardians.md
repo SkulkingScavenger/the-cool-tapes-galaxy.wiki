@@ -16,4 +16,5 @@ Grognarians wear their beards proudly and consider it dishonorable to shave. The
 
 Grognarian agriculture is founded on spongey, orange, fingerlike tubers grown in pools of fermenting grog-milk. These _chi'tau_ are ground into a flour and sintered with precious metals to create the _Daurr'i'tau_, the basic unit of grognarian currency.
 
-<a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Interstellar-Civilizations">Back to Civilizations Home</a>
+
+<a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Species">Back to Species Home</a>
