@@ -25,7 +25,10 @@ The crust of Placeholderus VIII is composed mostly of hydrogen, oxygen, and wate
 
 <img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/koldor-chromewurm.png" alt="koldor chrome-wurm"  height="300" width="400" align="left">
 
-Despite Placeholderus' extreme cold and gravitational pressure, the abundance of chemical energy in the form of liquid hydrogen and oxygen, as well as chemically valuable catalysts has allowed many organisms to thrive in the otherwise harsh environment. Some of the earliest lifeforms consisted primarily of bacteria-like microorganisms who used controlled hydrogen explosions to achieve motion, using the excess force to propel themselves through the oceans, while protecting themselves with shells of chrome and other non-reactive elements. As creatures became larger, the ability to exploit these volatile substances remained key, as did the ability to survive near-constant contact with them. 
+**Evolutionary History**<br>
+Despite Placeholderus' extreme cold and gravitational pressure, the abundance of chemical energy in the form of liquid hydrogen and oxygen, as well as chemically valuable catalysts has allowed many organisms to thrive in the otherwise harsh environment. 
+
+Some of the earliest lifeforms consisted primarily of bacteria-like microorganisms who used controlled hydrogen explosions to achieve motion, using the excess force to propel themselves through the oceans, while protecting themselves with shells of chrome and other non-reactive elements. As creatures became larger, the ability to exploit these volatile substances remained key, as did the ability to survive near-constant contact with them. 
 
 <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Planets">Back to Planets Home</a>
 
