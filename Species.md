@@ -6,6 +6,7 @@ A list of sentient/pseudo-sentient/generally-interesting species known to inhabi
 <li><i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Herringers">Herringers</i></li>
 <li><a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zishras">Zishras</a></li>
 <li><a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Skobble">Skobble</a></li>
+<li><i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Vidrax">Vidrax</i></li>
 <li><i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Mimes-and-Clowns">Mimes and Clowns</i></li>
 <li><i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Tu'Di">Tu'Di</i></li>
 </ul>
