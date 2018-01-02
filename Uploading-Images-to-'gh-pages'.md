@@ -3,11 +3,13 @@ download git for free <a href="">here</a><br>
 create an account <a href="">here</a><br>
 request permission from me at SkulkingScavenger@gmail.com (be sure to include your correctly spelled github username)<br>
 
-If you have not already cloned the repository:<br>
-1. open up terminal (or the git client of your choice) and navigate to the directory you want to keep the project in<br>
+NOTE: following instructions use terminal commands. If using a client, use their recommended method instead. All you need to change is the `content` folder on the `gh-pages` branch
+
+<b>If you have not already cloned the repository:</b><br>
+1. Open up terminal (or git bash if you chose to install it) and navigate to the directory you want to keep the project in.<br>
 2. clone the repository<br>
 `git clone https://github.com/SkulkingScavenger/the-cool-tapes-galaxy.git`<br>
-3. checkout the "gh-pages" branch<br>
+3. checkout the `gh-pages` branch<br>
 `git checkout gh-pages`<br>
 4. add your pictures to the `content` folder. There should be a bunch of .pngs there already<br>
 5. Finally, push your changes to the cloud<br>
@@ -15,10 +17,10 @@ If you have not already cloned the repository:<br>
 `git commit -m "a short description of what you changed"`<br>
 `git push`<br>
 
-if you already have the repository cloned:<br>
+<b>If you already have the repository cloned:</b><br>
 1. pull down the latest version to avoid conflicts<br>
 `git pull`<br>
-2. checkout the "gh-pages" branch<br>
+2. checkout the `gh-pages` branch<br>
 `git checkout gh-pages`<br>
 3. add your pictures to the `content` folder as above<br>
 4. push your changes<br>
