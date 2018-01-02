@@ -1,8 +1,7 @@
 Welcome to the the-cool-tapes-galaxy wiki
 
-Put text-based work here.
-
-The most important section is the <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Lore-Home">Lore</a> section. Everything else is residual
+The most important section is the <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Lore-Home">Lore</a> section. Everything else is peripheral.<br> 
+Use the To-Do list to request actual mechanics for the game, or look for suggestions if you're a coder. The gallery is a place to post images outside their page, either because they won't fit or because its not an official picture (jokes, early drafts etc.).
 
 **Adding Images**<br>
 If you want to add images, you can use the markdown method in the editor or HTML. HTML is required for advanced formatting options like resizing and aligning. The following example produces an image that is left-aligned and 300x500 pixels in size. if the url is invalid or cannot be loaded, the alternate text "my pic" will be displayed.<br>
