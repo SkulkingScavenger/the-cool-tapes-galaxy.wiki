@@ -11,11 +11,7 @@
 **Year Length** 1896 earth days<br>
 **Surface Gravity**: 10.2 m/s^2<br>
 **Satellites**<br>
-&nbsp;&nbsp;&nbsp;&nbsp;Kuu<br>
-&nbsp;&nbsp;&nbsp;&nbsp;Luurak<br>
-&nbsp;&nbsp;&nbsp;&nbsp;Dokal<br>
-&nbsp;&nbsp;&nbsp;&nbsp;Kol<br>
-&nbsp;&nbsp;&nbsp;&nbsp;Uurol<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Kuu, Luurak, Dokal, Kol, Uurol<br>
 **Sentient Inhabitants**:<br>
 &nbsp;&nbsp;&nbsp;&nbsp;<i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakasi">Unknown</i><br>
 **Political Affiliation**:<br>
