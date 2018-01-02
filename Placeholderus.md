@@ -29,6 +29,6 @@ Despite it's extreme cold and gravitational pressure, the abundance of chemical 
 
 <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Planets">Back to Planets Home</a>
 
-<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/koldor-microorganisms.png" alt="koldor microorganisms"  height="300" width="400" align="left">
+<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/koldor-microorganisms.png" alt="koldor microorganisms"  height="600" width="800" align="left">
 
 
