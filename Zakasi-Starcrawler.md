@@ -4,7 +4,7 @@
 **Classification**: Stealth Cruiser<br>
 **Crew**: 30-60<br>
 **Passenger Capacity**: 300<br>
-**FTL Engine**: Zakasi Hyper Burrower (Wormhole Generator)<br>
+**FTL Engine**: <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakasi-Hyperspace-Burrower">Zakasi Hyperspace Burrower</a> (Wormhole Generator)<br>
 **Power Generator**: Hybrid Solar/Fission<br>
 **On-board Weapons Systems**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;_Death Shrimp_ Broadside Rail Gun batteries<br>
