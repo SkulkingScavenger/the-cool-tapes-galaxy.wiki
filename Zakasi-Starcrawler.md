@@ -5,7 +5,7 @@
 **Crew**: 30-60<br>
 **Passenger Capacity**: 300<br>
 **FTL Engine**: <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakasi-Hyperspace-Burrower">Zakasi Hyper Burrower</a><br>
-**Power Generator**: Hybrid Solar/Fission<br>
+**Power Generator**: Solar/Fission<br>
 **On-board Weapons Systems**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;_Death Shrimp_ Broadside Rail Gun batteries<br>
 &nbsp;&nbsp;&nbsp;&nbsp;_Harpoon_ Warp Disruptor<br>
