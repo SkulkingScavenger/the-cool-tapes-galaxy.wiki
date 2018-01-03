@@ -1,6 +1,6 @@
 <img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakasi-starship.png" alt="zakasi starship" width="400" height="300" align="right">
 
-**Manufacturer**: <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakasi-Clans">Zakasi Clans</a><br>
+**Manufacturing Civilization:** <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakasi-Clans">Zakasi Clans</a><br>
 **Classification**: Stealth Cruiser<br>
 **Crew**: 30-60<br>
 **Passenger Capacity**: 300<br>
