@@ -7,7 +7,7 @@
 **FTL Engine**: <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakasi-Hyperspace-Burrower">Zakasi Hyper Burrower</a><br>
 **Power Generators**: Solar, Fission<br>
 **On-board Weapons Systems**<br>
-&nbsp;&nbsp;&nbsp;&nbsp;_Death Shrimp_ Broadside Rail Gun batteries<br>
+&nbsp;&nbsp;&nbsp;&nbsp;_Death Shrimp_ Rail Gun batteries<br>
 &nbsp;&nbsp;&nbsp;&nbsp;_Harpoon_ Warp Disruptor<br>
 &nbsp;&nbsp;&nbsp;&nbsp;_Nuisance_ Jammer Cluster Rockets<br>
 &nbsp;&nbsp;&nbsp;&nbsp;_Devilfish_ EMP missiles<br>
