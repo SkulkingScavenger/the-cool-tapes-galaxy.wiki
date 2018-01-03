@@ -27,7 +27,7 @@ Standard Operation involves wandering between transit lanes while cloaked and ri
 
 
 **Development**<br>
-The precursors to the starcrawlers were unmanned satellites modified to retrieve heavy metals from Zakaas' radioactive moons. Only after the invention of the Hyperspace Burrower were the starcrawlers fitted for use as transport vessels. From that point on, the starcrawlers were rapidly expanded and refitted until they reached their modern form. In fact, many of the earliest starcrawlers were built up piece by piece from one of the original scout vessels after the crew broke off from their clan and established the vessel as their _virr_. 
+The precursors to the starcrawlers were unmanned satellites modified to retrieve heavy metals from Zakaas' radioactive moons. Only after the invention of the <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakasi-Hyperspace-Burrower">Hyperspace Burrower</a> were the starcrawlers fitted for use as transport vessels. From that point on, the starcrawlers were rapidly expanded and refitted until they reached their modern form. In fact, many of the earliest starcrawlers were built up piece by piece from one of the original scout vessels after the crew broke off from their clan and established the vessel as their _virr_. 
 
 <img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakasi-starship-interior.png" alt="zakasi starship interior" width="400" height="300" align="right">
 
