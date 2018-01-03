@@ -9,8 +9,8 @@
 **On-board Weapons Systems**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;_Death Shrimp_ Broadside Rail Gun batteries<br>
 &nbsp;&nbsp;&nbsp;&nbsp;_Harpoon_ Warp Disruptor<br>
-&nbsp;&nbsp;&nbsp;&nbsp;_Nuisance_ Rail-delivered Jammer Cluster Rocket<br>
-&nbsp;&nbsp;&nbsp;&nbsp;_Devilfish_ Rail-delivered EMP Warhead<br>
+&nbsp;&nbsp;&nbsp;&nbsp;_Nuisance_ Jammer Cluster Rockets<br>
+&nbsp;&nbsp;&nbsp;&nbsp;_Devilfish_ EMP missiles<br>
 **Primary Sensor Systems**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Radar environmental mapping array<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Accelerated photon collector array<br>
