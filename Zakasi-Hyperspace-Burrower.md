@@ -1,6 +1,7 @@
 **Manufacturing Civilization:** <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakasi-Clans">Zakasi Clans</a><br>
+**Classification:** Wormhole Generator
 
-The Zakasi Hyperspace Burrower is a device used to achieve faster-than-light travel, developed by the <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakasi">Zakasi</a> and used by their notorious <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Starcrawler">Starcrawlers</a>.
+The Zakasi Hyperspace Burrower is a Wormhole Generator used to achieve faster-than-light travel, developed by the <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakasi">Zakasi</a> and used by their notorious <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Starcrawler">Starcrawlers</a>.
 
 The Hyperspace Burrower uses intense bursts of energy to rapidly create and destroy antimatter within a hyper-gravitational field, creating bubble-like distortions in space-time. By directing these distortions, the device burrows through hyperspace, leaving a usable wormhole. 
 
