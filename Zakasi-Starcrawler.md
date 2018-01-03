@@ -16,7 +16,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;Accelerated photon collector array<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Entangled Sensor Field<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Raichikiri Prescience Analyzer<br>
-&nbsp;&nbsp;&nbsp;&nbsp;_Anglerfish_ Hyper-gravitational field detector<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Hyper-gravitational field detector<br>
 
 
 The Zakasi Starcrawler is essentially a mobile battle station. It's crew consists of both technicians and warriors, both of whom may live on-board for decades. When positioned next to a star, its solar fins can power an idle vessel indefinitely, reserving it's radioactive fuel for combat and FTL transit. 
