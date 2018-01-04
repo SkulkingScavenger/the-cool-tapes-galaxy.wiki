@@ -1,3 +1,5 @@
+<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/sekorai.png" alt="sekorai"  height="300" width="300" align="right">
+
 **Homeworld**: <i>Sharaag</i><br>
 **Culture**: Solitary<br>
 **Thermal Regulation**: ectotherm<br>
