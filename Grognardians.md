@@ -12,6 +12,8 @@ The Grognarians are a race of katana-wielding warriors hailing from the distant 
 
 Originating in the cold mountains of Grognarius prime, The grognarians evolved thick, insulated hides and great manes to help protect them from the frigid temperatures. Even so, they preferred to live deep underground, occasionally venturing out to drink the mineral-dense moisture that coalesced on the slopes. It was deep within the mountains that the grognarians developed their sacred communication methods, unchanged for over a hundred million years.
 
+<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/grognardian-fighter.png" alt="grognardian fighter" height="300" width="300" align="left">
+
 Grognarians wear their beards proudly and consider it dishonorable to shave. Their leaders, the graybeards, are almost completely immobilized by their stupendous foliage. 
 
 Grognarian agriculture is founded on spongey, orange, fingerlike tubers grown in pools of fermenting grog-milk. These _chi'tau_ are ground into a flour and sintered with precious metals to create the _Daurr'i'tau_, the basic unit of grognarian currency.
