@@ -1,5 +1,8 @@
 ![space zakasi](https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/space-zakasi.png)
 ![space zakasi](https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakasi-armor.png)
+![space zakasi](https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakasi-reference-0.png)
+![space zakasi](https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakasi-reference-1.png)
+## Zakasi Technology
 ![space zakasi](https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakasi-starship.png)
 ![space zakasi](https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakasi-starship-interior.png)
 ![space zakasi](https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakasi-starship-schematic.png)
@@ -7,8 +10,13 @@
 ![space zakasi](https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakasi-fighter.png)
 ![space zakasi](https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakasi-wavecrawler.png)
 ![space zakasi](https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakaas-city.png)
+## Zakasi Homeworld
 ![space zakasi](https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakaas.png)
 ![space zakasi](https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakaas-horizon.png)
 ![space zakasi](https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakaas-seabeast.png)
+## Discarded Concepts
+![space zakasi](https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakasi-concept-0.png)
+![space zakasi](https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakasi-concept-1.png)
+![space zakasi](https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakasi-concept-2.png)
 
 <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Gallery">Back to Gallery Home</a>
