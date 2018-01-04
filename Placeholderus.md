@@ -1,4 +1,4 @@
-<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/koldor.png" alt="koldor"  height="300" width="300" align="right">
+<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/placeholderus.png" alt="placeholderus"  height="300" width="300" align="right">
 
 **Radius**: 12,883 km<br>
 **Mass**: 6.59×10^24 kg<br>
@@ -22,7 +22,7 @@ Placeholderus VIII lies at the edge of the Placeholderus star system, but is muc
 
 The planet's crust is composed mostly of hydrogen, oxygen, and water, but also contains substantial quantities of heavy metals from the platinum group deposited by meteorites. Of these last, ruthenium is notable as having come to play an important part in the biochemical processes of native creatures, due to its role as a catalyst in metabolizing hydrogen compounds. hydrogen and oxygen are found in all major phase states, forming the atmosphere, crust, and oceans. most of the planet's surface water exists as ice due to extremely cold temperatures, although many organisms reach internal temperatures high enough to melt it, and in which state it is used for certain metabolic processes. 
 
-<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/koldor-chromewurm.png" alt="koldor chrome-wurm"  height="300" width="400" align="left">
+<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/placeholderus-chromewurm.png" alt="placeholderus chrome-wurm"  height="300" width="400" align="left">
 
 **Evolutionary History**<br>
 Despite Placeholderus' extreme cold and atmospheric pressure, the abundance of chemical energy in the form of liquid hydrogen and oxygen, as well as chemically valuable catalysts has allowed many organisms to thrive in the otherwise harsh environment. 
@@ -31,6 +31,6 @@ Some of the earliest lifeforms consisted primarily of bacteria-like microorganis
 
 <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Planets">Back to Planets Home</a>
 
-<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/koldor-microorganisms.png" alt="koldor microorganisms"  height="600" width="800" align="left">
+<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/placeholderus-microorganisms.png" alt="placeholderus microorganisms"  height="600" width="800" align="left">
 
 
