@@ -14,7 +14,7 @@
 **Primary Sensor Systems**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Radar environmental mapping array<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Accelerated photon collector array<br>
-&nbsp;&nbsp;&nbsp;&nbsp;Entangled Sensor Field<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Quantum Relay Sensor Field<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Raichikiri Prescience Analyzer<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Hyper-gravitational field detector<br>
 
@@ -46,7 +46,7 @@ Starcrawlers fight at advantage against most vessels while 3-5 lightseconds away
 
 If the enemy detects the Starcrawler in time to deploy countermeasures, or if engaged against multiple targets, Devilfish rockets are followed by Nuisance Rockets, disrupting enemy communications and radar. Once all enemy sensor arrays have been disabled, the Starcrawler closes and deploys the Leeches. 
 
-In order to avoid damaging valuable cargo on board prey vessels, the starcrawler uses its rail guns primarily for defense, or if a fight is going badly. If the ship has an onboard Raichikiri in a state of prophecy, The crew may be able to aim the cannons with enough precision to knock out engines or weapons systems without destroying the rest of the ship. Alternatively, if a field of entangled particles has been established, the rail-guns may still be used accurately within a few light-seconds of the target
+In order to avoid damaging valuable cargo on board prey vessels, the starcrawler uses its rail guns primarily for defense, or if a fight is going badly. If the starcrawler has had time to deploy its Quantum Relay Sensor Field prior to the battle (i.e., if it initiates the battle via the _Harpoon_), The crew may be able to aim the cannons with enough precision to knock out engines or weapons systems without destroying the rest of the ship. Alternatively, if a field of entangled particles has been established, the rail-guns may still be used accurately within a few light-seconds of the target
 
 
 <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Ships">Back to Ships Home</a>
