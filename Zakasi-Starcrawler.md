@@ -15,7 +15,6 @@
 &nbsp;&nbsp;&nbsp;&nbsp;Radar environmental mapping array<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Accelerated photon collector array<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Quantum Relay Sensor Field<br>
-&nbsp;&nbsp;&nbsp;&nbsp;Raichikiri Prescience Analyzer<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Hyper-gravitational field detector<br>
 
 
