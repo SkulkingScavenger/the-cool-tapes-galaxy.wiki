@@ -42,7 +42,7 @@ After a prey vessel has been defeated, the starcrawler moves in range and takes 
 To replenish their native atmosphere of sulphur dioxide, zakasi maintain huge vats of Vrrak Maggots, which break down organic waste and sulphur hydroxide to create liquid water and sulphur-dioxide. these Vrrak double as a food source and organic waste disposal, and for this reason are preferred over mechanical methods of atmospheric regulation.
 
 **Combat**<br>
-Starcrawlers fight at advantage against most vessels while 3-5 lightseconds away. Starcrawlers prefer to initiate a fight with devilfish EMP Rockets to disable the enemy sensors, which due to their wide area of effect do not require perfect precision. If the blast catches a lone target with it's fighters still on board, the battle may be ended before it even begins. 
+Starcrawlers fight at advantage against most vessels while 3-5 lightseconds away. Starcrawlers prefer to initiate a fight with rail-delivered _Devilfish_ EMP Rockets to disable the enemy sensors, which due to their wide area of effect and post-launch navigation systems do not depend on FTL sensors to reliably hit a moving target. If the blast catches a lone target with it's fighters still on board, the battle may be ended before it even begins. 
 
 If the enemy detects the Starcrawler in time to deploy countermeasures, or if engaged against multiple targets, Devilfish rockets are followed by Nuisance Rockets, disrupting enemy communications and radar. Once all enemy sensor arrays have been disabled, the Starcrawler closes and deploys the Leeches. 
 
