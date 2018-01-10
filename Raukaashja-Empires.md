@@ -2,7 +2,7 @@ Language: Raukaashja Common<br>
 Primary Species: <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Raukaashja">Space Raukaashja</a><br>
 Capital World: <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Shauraaj">Shauraaj</a><br>
 
-The <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Raukaashja">Raukaashja</a><br> form tightly organized societies, or _Vauraashja_, predicated upon war and combat. The Vauraashja are further subdivided into biologically distinct castes known as _Zaraushja_. 
+The <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Raukaashja">Raukaashja</a> form tightly organized societies, or _Vauraashja_, predicated upon war and combat. The Vauraashja are further subdivided into biologically distinct castes known as _Zaraushja_. 
 
 **Government**<br>
 Raukaashja empires are led by a hierarchy of aristocrats, at the pinnacle of which is an emperor. The details of governance varies from empire to empire, but the emperor's power is never absolute except in matters of war. Even when the emperor's power extends over legislative and economic matters without deference to councils or dedicated offices, even the emperor is subordinate to the rigid codes of the Sauraakji caste, which are absolute, and for violating which even an emperor may be made casteless and exiled. 
