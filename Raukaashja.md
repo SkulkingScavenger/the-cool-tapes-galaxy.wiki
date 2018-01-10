@@ -6,7 +6,7 @@
 **Respiration**: Chlorine<br>
 **Height**: 180-220cm<br>
 **Mass**: 120-150kg<br>
-**Voice**: Ur-Quan<br>
+**Voice**: bug noises<br>
 
 The Raukaashja are a race of interstellar conquerors. They are sentient bipeds and obligate carnivores evolved from arboreal apex predators. Their tightly regimented and genetically stratified societies retain traces of hive structures found in earlier ancestors.
 
