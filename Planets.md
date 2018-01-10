@@ -1,6 +1,7 @@
 Planets, Planetoids, Major Moons, and other Habitable Masses in the Cool Tapes Galaxy
 <ul>
 <li><a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakaas">Zakaas</a></li>
+<li><a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Shauraaj">Shauraaj</a></li>
 <li><a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Placeholderus">Placeholderus</a></li>
 <li><i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Pizza-World">Pizza World(TM)</i></li>
 <li><i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Grognarius">Grognarius</i></li>
