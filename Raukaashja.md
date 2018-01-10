@@ -8,7 +8,7 @@
 **Mass**: 120-150kg<br>
 **Voice**: Ur-Quan<br>
 
-The Raukaashja are a race of interstellar conquerors made of of biologically distinct castes known as _Zaraushja_. They are sentient bipeds and obligate carnivores evolved from arboreal apex predators. Their current society retains traces of hive structures found in earlier ancestors.
+The Raukaashja are a race of interstellar conquerors. They are sentient bipeds and obligate carnivores evolved from arboreal apex predators. Their tightly regimented and genetically stratified societies retain traces of hive structures found in earlier ancestors.
 
 **Physiology**<br>
 Raukaashja are six-limbed bipeds, with one pair of locomotive limbs, one pair of tool manipulating limbs, and one pair of limbs ending in spikes of sharpened bone. these last aid in vertical locomotion and in melee combat, though with the invention of firearms the value of the latter has diminished outside of ritual or gladiatorial combat. Raukaashja additionally have long tails, which in some castes may end in a hardened spike similar to their scythes.
