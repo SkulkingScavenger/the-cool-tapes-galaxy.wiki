@@ -4,6 +4,8 @@ Capital World: <a href="https://github.com/SkulkingScavenger/the-cool-tapes-gala
 
 The <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Raukaashja">Raukaashja</a> form tightly organized societies, or _Vauraashja_, predicated upon war and combat. The Vauraashja are further subdivided into biologically distinct castes known as _Zaraushja_. 
 
+Though each of the major Raukaashja Empires has it's own capital star-system, the species homeworld, Shauraaj, is held sacred and most castes require their youth to make a pilgrimage as part of their coming of age rituals.
+
 Raukaashja Society is driven by honor and for most Raukaashja, there is no greater honor than victory in battle. In times of peace, the Raukaashja turn to Gladiatorial Combat and Big Game Hunting to slake their thirst for combat against worthy foes. Even in the age of interstellar travel, Single Combat is frequently preferred to the legal system as a method of conflict resolution, and Military Achievement remains one of the only, and by far the most common, methods of upward social mobility. By contrast, to suffer a humiliation in battle (what precisely this entails varies by caste and empire) is considered worse than death and is grounds for ritual suicide.
 
 However, as the Raukaashja empires go their ways and encounter new foes, even traditions as sacred as the codes have been altered where it becomes clear that such adaptation is necessary for victory. As technology advances, emphasis on single combat has slowly diminished and supporting roles such as weapons technicians and scouts have increased in honor.
