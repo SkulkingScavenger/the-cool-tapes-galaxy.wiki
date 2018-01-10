@@ -26,20 +26,5 @@ Raukaashja Society is driven by honor and for most Raukaashja, there is no great
 
 Raukaashja are immensely prideful and aggressive. They take for granted that anyone outside their empire is a foe. Those who defeat the Raukaashja in battle are accepted as worthy opponents, but they have nothing but contempt for conquered peoples, who they treat as utterly disposable. 
 
-**Raukaashja Castes**<br>
-_Sauraakji_<br> 
-The Sauraakji are Raukaashja nobles. They are expected to master grand strategy, serving as, military commanders, diplomats and legislators. Sauraakji are aloof and bound by strict societal protocols. They are recognizable by exaggerated and ornamental faceplates and scything talons, decreased muscle mass relative to size, and great height. 
-
-_Rau'Shjir_<br>
-The rank and file soldiers of the Raukaashja. The Rau'Shjir are the most gregarious of the Raukaashja, valuing comraderie, loyalty, and cooperation on par with personal prowess. They are the largest and toughest of the Raukaashja, with oversized exoskeletal armor and bulky musculature.
-
-_Shiraaj_<br>
-The most solitary of all Raukaashja, the Shiraaj originated as hunters and continue to serve their empire as specialists, scouts, assassins, and spies. Members of the Shiraaj castes place greater value on individual combat than on warfare, and consider the full _shir_, the process of locating, stalking, and retrieving a target, rather than the mere act of killing to be the source of honor. For the Shiraaji, stealth, retreat from disadvantageous circumstances and indirect methods are considered a mark of skill rather than acts of cowardice, while unnecessary collateral damage or allowing one's target to learn one's presence or identity are considered shameful. Shiraaj are smaller and less armored than the Rau'Shjir, but faster, more agile and similar in strength. their epidermis and plating are capable of shifting color slightly darker or lighter to match their environment.
-
-_Auraja_<br>
-Skilled craftsmen and engineers, the Auraja are the lowest of the Raukaashja castes, as they do not ordinarily participate in combat, yet their lives are still considered far more valuable than any non-Raukaashja or the Zaurakiri. The Auraja codes revolve around excellence and industry rather than combat performance. Recent technological advancements have helped advance the Auraja in the eyes of other Raukaashja, and fleet engineers may achieve status equivalent to Rau'shjir. Auraja are the smallest of all Raukaashja, with diminished scythes and elongated, nimble fingers. 
-
-_Zaurakiri_<br>
-The Casteless, the Zaurakiri are exiles, Raukaashja who have broken the codes of their caste and been stripped of honor. Banished from their empires and forbidden to return, most prefer to take their own lives. Those who do not may find work as mercenaries or criminals, attempting to forge their own codes. Other Raukaashja view them as less honorable than non-Raukaashja, yet more worthy as opponents due to their obvious biological superiority. Zaurakiri are often non-typical in their mentality, yet their instinctive aggression and ingrained obsession with honor and rank never entirely disappear. 
 
 <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Species">Back to Species Home</a>
