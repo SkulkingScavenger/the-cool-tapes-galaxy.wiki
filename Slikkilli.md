@@ -6,7 +6,7 @@
 **Respiration**: Electrosynthesis<br>
 **Length**: 220-300cm<br>
 **Mass**: 20-40kg<br>
-**Voice**: R2D2<br>
+**Voice**: voltorb from pokemon<br>
 
 Slikkilli are carbon based organisms who arose on the storm-covered world of Sillik XI. The little light that reached the planet from its distant star was prevented from reaching the surface by it's thick, roiling atmosphere of water vapor. Lacking sunlight, the planet's inhabitants survived by exploiting the static electricity produced by the eternal storms. 
 
