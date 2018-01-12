@@ -1,4 +1,4 @@
-<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/space-raukaashja.png" alt=""  height="300" width="300" align="right">
+<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/raukaashja.png" alt="raukaashja"  height="300" width="300" align="right">
 
 **Homeworld**: <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Shauraaj">Shauraaj</a><br>
 **Culture**: <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Raukaashja-Empires">Raukaashja Empires</a><br>
@@ -18,6 +18,9 @@ The ancestors of the Raukaashja were supported by exoskeletons, but these evolve
 Raukaashja have eight eyes, protected by bony faceplates. They lack external ears, but their bodies, especially their heads, are covered with wiry sensor antennae. These antennae lack the dexterity to manipulate tools, but can be flexed or extended. they are sensitive to pressure waves, scent, and electromagnetic radiation. Significantly, it is by means of these antennae that Raukaashja pheromones are emitted and received, enabling Raukaashja to identify each other and communicate nonverbally at a distance.
 
 Raukaashja molt throughout their life, and will eventually regenerate lost limbs. They are unable to regenerate their eyes however, which likely contributed to their protective plates and redundancy.  
+
+<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/raukaashja-hunter.png" alt="raukaashja"  height="300" width="300" align="right">
+
 
 **Psychology**<br>
 Raukaashja psychology is fundamentally predatory regardless of caste. Even among the species' artisans and engineers, the drive to conquer and win glory surpasses even the urge to survive.  
