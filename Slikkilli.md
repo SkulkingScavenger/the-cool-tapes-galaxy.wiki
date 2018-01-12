@@ -13,7 +13,7 @@ Slikkilli are carbon based organisms who arose on the storm-covered world of Sil
 
 The Slikkilli were the apex predators of this world, developing increasing sentience in order to better process signals emitted by others of their kind.
 
-They are large, flat, raylike creatures who float through the atmosphere by compressing and decompressing gasses within their body. Their underside houses 5 pairs of grasping limbs used for catching prey and manipulating tools.
+They are large, flat, raylike creatures who float through the atmosphere by compressing and decompressing gasses within their body. Their underside houses six pairs of grasping limbs used for catching prey and manipulating tools.
 
 Their core contains a large hump, which houses their gas-compressing organs and a pair of large, metallic, acid-producing organs that function as organic batteries. Slikilli are able to release energy stored or produced in these organs to emit electrical charges. 
 
