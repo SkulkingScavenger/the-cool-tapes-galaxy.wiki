@@ -1,7 +1,7 @@
 <img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakaas.png" alt="zakaas"  height="300" width="300" align="right">
 
-**Radius**: 6421 km
-**Mass**: 5.46×10^24 kg
+**Radius**: 6421 km<br>
+**Mass**: 5.46×10^24 kg<br>
 **Surface Temperature**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Minimum: −226°F<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Mean: −82°F<br>
