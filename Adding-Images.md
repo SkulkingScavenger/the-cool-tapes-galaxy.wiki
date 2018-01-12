@@ -1,6 +1,8 @@
-If you want to add images, you can use the markdown method in the editor or HTML. HTML is required for advanced formatting options like resizing and aligning. 
+If you want to add images, you can use markdown or HTML. There's also an add image button in the editor if you like, but all it does is generate markdown for you. This is the syntax for it.
 
-The following example produces an image that is left-aligned and 300x500 pixels in size. if the url is invalid or cannot be loaded, the alternate text "my pic" will be displayed.
+`![text for screenreaders](http://url-of-your-image-here)`
+
+HTML is required for advanced formatting options like resizing and aligning. The following example produces an image that is left-aligned and 300x500 pixels in size. if the url is invalid or cannot be loaded, the alternate text "my pic" will be displayed.
 
 `<img src="http://url-of-your-image-here" alt="my pic" align="left" width="300" height="500"`<br>
 
