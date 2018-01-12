@@ -29,7 +29,7 @@ Slikkilli behavior often appears alien to other carbon-based lifeforms. Having e
 
 Slikkilli do not form family units and share many traits with solitary creatures. Their sense of empathy arises from an instinct to retain low density populations while maintaining communication nodes. 
 
-Their society is based fundamentally on the exchange of knowledge. Their system of 'nodes' originally arose to allow other slikilli to pinpoint the location of threats, by relaying information at lightsepeed via bioluminescent signals. As the species developed greater sentience, this method of communication became organized and specialized, resulting in the series of nodes that together make up the grand Slikilli Network. Once the Slikilli Achieved Interstellar travel, the importance of these nodes increased, as it allowed the species to transfer knowledge relatively quickly .
+Their society is based fundamentally on the exchange of knowledge. Their system of 'nodes' originally arose to allow other slikilli to pinpoint the location of threats, by relaying information at lightsepeed via bioluminescent signals. As the species developed greater sentience, this method of communication became organized and specialized, resulting in the series of nodes that together make up the grand Slikilli Network. Once the Slikilli Achieved Interstellar travel, the importance of these nodes increased, as it allowed the species to transfer knowledge relatively quickly across vast interstellar spaces.
 
 
 <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Species">Back to Species Home</a>
