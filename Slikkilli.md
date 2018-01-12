@@ -13,7 +13,7 @@ Slikkilli are carbon based organisms who arose on the storm-covered world of Sil
 
 The Slikkilli were the apex predators of this world, developing increasing sentience in order to better process signals emitted by others of their kind.
 
-They are large, flat, raylike creatures who float through the atmosphere by compressing and decompressing gasses within their body. 
+They are large, flat, raylike creatures who float through the atmosphere by compressing and decompressing gasses within their body. Their underside houses 5 pairs of grasping limbs used for catching prey and manipulating tools.
 
 Their core contains a large hump, which houses their gas-compressing organs and a pair of large, metallic, acid-producing organs that function as organic batteries. Slikilli are able to release energy stored or produced in these organs to emit electrical charges. 
 
@@ -22,7 +22,7 @@ They feed primarily on smaller creatures in the atmosphere, from which they obta
 <img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/slikkilli-reference.png" alt="slikkilli"  height="300" width="300" align="left">
 
 **Senses**<br>
-Slikkilli rely predominantly on eyesight for navigation, with eyes located throughout their body. Many sets of eyes, especially on their head, are specialized to view certain wavelengths, giving them an effective visual range from ultraviolet to microwave frequencies. Their bodies are, in addition, extremely sensitive to electromagnetic fields, able to pinpoint the power and source of any field they may enter. 
+Slikkilli rely predominantly on eyesight for navigation, with eyes located throughout their body. Many sets of eyes and antennae, especially on their head, are specialized to view certain wavelengths, giving them an effective visual range from ultraviolet to microwave frequencies. Their bodies are, in addition, extremely sensitive to electromagnetic fields, able to pinpoint the power and source of any field they may enter. 
 
 **Psychology**<br>
 Slikkilli behavior often appears alien to other carbon-based lifeforms. Having evolved from free-floating and nomadic electron-grazers, slikilli lack territoriality, preferring to wander away from densely populated regions. Because of their natural disinclination to initiate battle over territory, they are sometimes mistakenly viewed as pacifists. 
