@@ -9,7 +9,7 @@
 **Voice**: Donald Duck<br>
 
 **Physiology**<br>
-Zakasi are long ratlike scavengers from the dark water planet Zakaas. Zakasi naturally produce sulfuric acid naturally during their metabolic processes and have low base PH. consequently, they have a natural tolerance for acids but are vulnerable to high alkalinity. 
+Zakasi are long ratlike scavengers from the dark water planet Zakaas. Zakasi naturally produce sulfuric acid during their metabolic processes and have low base PH. consequently, they have a natural tolerance for acids but are vulnerable to high alkalinity. 
 
 Due to zakaas' inhospitable surface, almost all life evolved either under the seas or in the volcanic tunnels running through the planetary crust. The amphibious predecessors of the zakasi migrated from the deep sea into the (relatively) dry tunnels to avoid larger organisms and take advantage of the hot, energy-rich atmosphere. Although originally the ability to metabolize sulfur-dioxide into sulfuric acid was an opportunistic adaptation, modern zakasi are dependent on this substance and exist in a symbiotic relationship with fungi and bacteria that produce it.
 
