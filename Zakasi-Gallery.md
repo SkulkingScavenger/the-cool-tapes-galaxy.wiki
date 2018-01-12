@@ -1,5 +1,6 @@
 ![space zakasi](https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/space-zakasi.png)
 ![space zakasi](https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakasi-armor.png)
+![space zakasi](https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakasi-ambush.png)
 ![space zakasi](https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakasi-reference-0.png)
 ![space zakasi](https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakasi-reference-1.png)
 ## Zakasi Technology
