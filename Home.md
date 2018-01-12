@@ -11,4 +11,4 @@ This is a 100% collaborative project and its under version control so don't worr
 Adding content for Lore is the main thing. Text, graphics, etc. 
 If you're making something completely new, make a new page for it. The main thing to remember while doing this is to add links to your new page so people can find it.
 
-If you have a picture and don't know how to add it, consult the <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Guide-To-Adding-Images">Guide to Adding Images</a>.
+If you have a picture and don't know how to add it, consult the <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Adding-Images">Guide to Adding Images</a>.
