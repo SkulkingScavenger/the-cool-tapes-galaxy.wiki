@@ -9,7 +9,7 @@
 **Voice**: R2D2<br>
 
 **Physiology**<br>
-Slikkilli are carbon based organisms who arose on the storm-covered world of Sillik XI. Of the little light that reached the planet from its distant star, almost none penetrated the thick, roiling atmosphere of water vapor. Lacking sunlight, the planet's inhabitants survived by exploiting the static electricity produced by the storms. 
+Slikkilli are carbon based organisms who arose on the storm-covered world of Sillik XI. The little light that reached the planet from its distant star was prevented from reaching the surface by it's thick, roiling atmosphere of water vapor. Lacking sunlight, the planet's inhabitants survived by exploiting the static electricity produced by the eternal storms. 
 
 The Slikkilli were the apex predators of this world, developing increasing sentience in order to better process signals emitted by others of their kind. From aerial predators, they evolved into the planet's first interstellar race, colonizing the atmosphere with vast floating cities of platforms and cables.
 
@@ -25,11 +25,11 @@ They feed primarily on smaller creatures in the atmosphere, from which they obta
 Slikkilli rely predominantly on eyesight for navigation, with eyes located throughout their body. Many sets of eyes and antennae, especially on their head, are specialized to view certain wavelengths, giving them an effective visual range from ultraviolet to microwave frequencies. Their bodies are, in addition, extremely sensitive to electromagnetic fields, able to immediately identify the strength, polarity, and source of any field they enter. 
 
 **Psychology**<br>
-Slikkilli behavior often appears alien to other carbon-based lifeforms. Having evolved from free-floating and nomadic electron-grazers, slikilli lack territoriality, preferring to wander away from densely populated regions. Because of their natural disinclination to initiate battle over territory, they are sometimes mistakenly viewed as pacifists. 
+Slikkilli behavior often appears alien to other carbon-based lifeforms. Having evolved from free-floating and nomadic aerial hunters, slikilli lack territoriality, preferring to wander away from densely populated regions. Because of their natural disinclination to initiate battle over territory, they are sometimes mistakenly viewed as pacifists. 
 
 Slikkilli do not form family units and share many traits with solitary creatures. Their sense of empathy arises from an instinct to retain low density populations while maintaining communication nodes. 
 
-Their society is based fundamentally on the exchange of knowledge. Their system of 'nodes' originally arose to allow other slikilli to pinpoint the location of threats, by relaying information at lightsepeed via bioluminescent signals. As the species developed greater sentience, this method of communication became organized and specialized, resulting in the series of nodes that together make up the grand Slikilli Network. Once the Slikilli Achieved FTL travel, the importance of these nodes increased, as it allowed the species to transfer knowledge relatively quickly across vast interstellar spaces.
+Their society is based fundamentally on the exchange of knowledge. Their system of 'nodes' originally arose to allow other slikilli to pinpoint the location of threats, by relaying information at lightspeed via bioluminescent signals. As the species developed greater sentience, this method of communication became organized and specialized, resulting in the series of nodes that together make up the grand Slikilli Network. Once the Slikilli Achieved FTL travel, the importance of these nodes increased, as it allowed the species to transfer knowledge relatively quickly across vast interstellar spaces.
 
 
 <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Species">Back to Species Home</a>
