@@ -19,7 +19,7 @@ The ancestors of the Raukaashja were supported by exoskeletons, but these evolve
 
 Raukaashja have eight eyes, protected by bony faceplates. They lack external ears, but their bodies, especially their heads, are covered with wiry sensor antennae. These antennae lack the dexterity to manipulate tools, but can be flexed or extended. they are sensitive to pressure waves, scent, and electromagnetic radiation. Significantly, it is by means of these antennae that Raukaashja pheromones are emitted and received, enabling Raukaashja to identify each other and communicate nonverbally at a distance.
 
-Raukaashja molt throughout their life, and will eventually regenerate lost limbs. They are unable to regenerate their eyes however, which considering to their aggressive behavior likely favored the evolution of their protective plates and redundancy.  
+Raukaashja molt throughout their life, and will eventually regenerate lost limbs. They are unable to regenerate their eyes however, which, considering their aggressive behavior, likely favored the evolution of their protective plates and redundancy.  
 
 
 **Psychology**<br>
