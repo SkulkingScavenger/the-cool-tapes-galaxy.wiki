@@ -9,9 +9,9 @@
 **Voice**: R2D2<br>
 
 **Physiology**<br>
-Slikkilli are carbon based organisms who arose on the storm-covered world of Sillik XI. The distant sun was readily blocked out by the clouds of water vapor, but the planet's inhabitants were able to derive energy from the static electricity produced by high friction within the storms. 
+Slikkilli are carbon based organisms who arose on the storm-covered world of Sillik XI. Of the little light that reached the planet from its distant star, almost none penetrated the thick, roiling atmosphere of water vapor. Lacking sunlight, the planet's inhabitants survived by exploiting the static electricity produced by the storms. 
 
-The Slikkilli were the apex predators of this world, developing increasing sentience in order to better process signals emitted by others of their kind.
+The Slikkilli were the apex predators of this world, developing increasing sentience in order to better process signals emitted by others of their kind. From aerial predators, they evolved into the planet's first interstellar race, colonizing the atmosphere with vast floating cities of platforms and cables.
 
 They are large, flat, raylike creatures who float through the atmosphere by compressing and decompressing gasses within their body. Their underside houses six pairs of grasping limbs used for catching prey and manipulating tools.
 
