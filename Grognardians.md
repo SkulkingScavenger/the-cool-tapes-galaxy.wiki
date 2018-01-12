@@ -16,7 +16,10 @@ Originating in the cold mountains of Grognarius prime, The grognarians evolved t
 
 Grognarians wear their beards proudly and consider it dishonorable to shave. Their leaders, the graybeards, are almost completely immobilized by their stupendous foliage. 
 
+**Economy**<br>
 Grognarian agriculture is founded on spongey, orange, fingerlike tubers grown in pools of fermenting grog-milk. These _chi'tau_ are ground into a flour and sintered with precious metals to create the _Daurr'i'tau_, the basic unit of grognarian currency.
 
+**Religion**<br>
+Grognarians do not worship any deity, considering belief in such beings to be a mark of ignorance, and instead venerating certain of their most ancient texts as sacred. Grognarians believe that they are sufficiently enlightened by their own intellects, and are euphoric on this count.
 
 <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Species">Back to Species Home</a>
