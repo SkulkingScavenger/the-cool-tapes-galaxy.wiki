@@ -6,7 +6,7 @@ Use the To-Do list to request actual mechanics for the game, or look for suggest
 The gallery is a place to post images outside their page, either because they won't fit or because its not an official picture (jokes, early drafts etc.).
 
 **Editing the Wiki**<br>
-This is a 100% collaborative telephone-gamey project and its under version control so don't worry about messing something up. We can always revert changes if its really really bad. On the other hand don't be offended if your contributions are edited by others later on.
+This is a 100% collaborative telephone-gamey project and its under version control so don't worry about messing something up. We can always revert changes if its really really bad.
 
 Adding content for Lore is the main thing. Text, graphics, etc.  Improving existing content is also appreciated. 
 
