@@ -16,8 +16,8 @@
 ![space zakasi](https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakaas-horizon.png)
 ![space zakasi](https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakaas-seabeast.png)
 ## Discarded Concepts
-<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakasi-concept-0.png" alt="concept" width="210" height="210" align="left">
-<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakasi-concept-1.png" alt="concept" width="210" height="210" align="left">
-<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakasi-concept-2.png" alt="concept" width="210" height="210" align="left">
+<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakasi-concept-0.png" alt="concept" width="211" height="211" align="left">
+<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakasi-concept-1.png" alt="concept" width="211" height="211" align="left">
+<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakasi-concept-2.png" alt="concept" width="211" height="211" align="left">
 
 <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Gallery">Back to Gallery Home</a>
