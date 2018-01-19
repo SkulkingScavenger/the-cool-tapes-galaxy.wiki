@@ -15,8 +15,8 @@
 **Political Affiliation**: <i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Raukaashja-Empires">The Communist Party</i><br>
 
 **Description**<br>
-Party Planet is a world of floam and gak presided over by the nigh-omnipotent Partygeist AI. Because partygeist's firmware cannot comprehend dates outside the range 1900-1999, by dictatorial fiat, it is always 1999 on party planet.
+Party Planet is a world of floam and gak presided over by the nigh-omnipotent Partygeist AI. Because partygeist's firmware cannot handle dates outside the range 1900-1999, by dictatorial fiat, it is always 1999 on party planet, effectively stopping the passage of time in any official capacity.
 
-the planet has no natural or native inhabitants, but explorers who come to close feel the siren call of The Party. those who set foot of the planet pretty much never leave and frankly why would they. 
+The planet has no natural or native inhabitants, but explorers who come to close feel the siren call of The Party. Those who set foot of the planet pretty much never leave and frankly why would they. 
 
 <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Planets">Back to Planets Home</a>
