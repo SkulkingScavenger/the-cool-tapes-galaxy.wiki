@@ -8,7 +8,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;Maximum: 110°F<br>
 **Surface Pressure:** 83.577 kPa<br>
 **Day Length** 12 earth hours<br>
-**Year Length**: <i>none</i><br>
+**Year Length**: <i>none</i> (see text)<br>
 **Surface Gravity**: 9.1 m/s^2<br>
 **Satellites:** <i>none</i><br>
 **Sentient Inhabitants**: <i>various</i><br>
