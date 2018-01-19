@@ -4,6 +4,7 @@ Planets, Planetoids, Major Moons, and other Habitable Masses in the Cool Tapes G
 <li><a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Shauraaj">Shauraaj</a></li>
 <li><a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Placeholderus">Placeholderus</a></li>
 <li><i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Pizza-World">Pizza World(TM)</i></li>
+<li><i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Party-Planet">Party Planet</i></li>
 <li><i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Grognarius">Grognarius</i></li>
 <li><i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Vidraxas">Vidraxas</i></li>
 <li><i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Sharaag">Sharaag</i></li>
