@@ -12,9 +12,7 @@
 **Surface Gravity**: 9.1 m/s^2<br>
 **Satellites: **<i>none</i><br>
 **Sentient Inhabitants**: <i>various</i><br>
-&nbsp;&nbsp;&nbsp;&nbsp;<i>various</i><br>
-**Political Affiliation**:<br>
-&nbsp;&nbsp;&nbsp;&nbsp;<i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Raukaashja-Empires">The Communist Party</i><br>
+**Political Affiliation**: <i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Raukaashja-Empires">The Communist Party</i><br>
 
 **Description**<br>
 Party Planet is a world of floam and gak presided over by the nigh-omnipotent Partygeist AI.
