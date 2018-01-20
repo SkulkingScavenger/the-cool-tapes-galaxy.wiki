@@ -1,4 +1,4 @@
-Also known as darkmoons, blackmoons, and shadowstations, these moon-sized stations are self-sustained secret cities slowly drifting through Deadspace. Their primary purpose is to serve as neutral grounds for criminal organizations and as places for space pirates to trade ill-gotten goods. These stations have thus become a major pillar in the ecology of the galactic underworld.
+Also known as darkmoons, blackmoons, and shadowstations, these moon-sized stations are self-sustained secret cities slowly drifting through Deadspace. They primarily serve as neutral grounds for criminal organizations and as places for space pirates to trade ill-gotten goods. These stations have thus become a major pillar in the ecology of the galactic underworld.
 
 
 **Locations**<br>
