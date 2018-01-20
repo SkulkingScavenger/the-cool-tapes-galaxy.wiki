@@ -1,0 +1,9 @@
+Also known as darkmoons, blackmoons, and shadowstations, these moon-sized stations are self-sustained secret cities slowly drifting through Deadspace. Their primary purpose is to serve as neutral grounds for criminal organizations and as places for space pirates to trade ill-gotten goods. These stations have thus become critical pillars of the galactic underworld.
+
+As havens and trading hubs for the galaxy's sizable criminal element, the moons are popular among sailors for their lawless starport cantinas, and among the influential for the anonymity and privacy of their palatial resorts. While pirates and criminals are common, the moons also attract unscrupulous and daring merchants, political dissidents, exiles, and anyone who wishes to vanish. 
+
+Because the shadow moons avoid standard interstellar routes and stick to the dark spaces between stars, the chance of discovering one by accident in the vastness of space is near to none. Instead, the coordinates of the stations are communicated to client organizations through various clandestine methods.  
+
+Because of their importance as middlemen for ill-gotten goods, the administrators of the shadow moons are immensely wealthy and influential figures. Together, these various criminal lords have been dubbed the Sinister Sixteen. Each is highly interested in maintaining the independence and prosperity of its station, while attempting to disgrace or weaken its rivals.
+
+The Clients of the Shadow Moons are a motley mix of criminals and exiles from every part of the galaxy. Their crews are similarly diverse but include a fair number of legitimate, if unscrupulous, laborers attracted by the wealth and luxury these stations have become notorious for.
