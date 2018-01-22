@@ -42,4 +42,5 @@ Skirriashi retain the mindset of their ambush predator ancestors, willing to lur
 Despite their anti-social and individualist nature, Skirriashi acknowledge the advantages of civilization and science as discovered by the zakasi and grudgingly seek to integrate with them.
 
 
-<a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Species-Home">Back to Species Home</a>
+
+<a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Species">Back to Species Home</a>
