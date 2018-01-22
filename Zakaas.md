@@ -15,6 +15,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;Varr<br>
 **Sentient Inhabitants**:<br>
 &nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakasi">Zakasi</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Skirriashi">Skirriashi</a><br>
 **Political Affiliation**:<br>
 &nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakasi-Clans">Zakasi Clans</a><br>
 
