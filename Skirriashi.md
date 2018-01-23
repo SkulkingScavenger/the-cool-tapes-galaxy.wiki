@@ -6,7 +6,7 @@
 **Respiration**: Sulfur-dioxide<br>
 **Height**: 450-570cm<br>
 **Mass**: 150-200kg<br>
-**Voice**: The Overmind from starcraft<br>
+**Voice**: The Hydralisk from starcraft<br>
 
 The Skirriashi are sentient ambush predators native to <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakaas">Zakaas</a>. They are the natural predators of the <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakasi">Zakasi</a>, to whom they are distantly related. 
 
