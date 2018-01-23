@@ -10,7 +10,7 @@
 
 The Skirriashi are sentient ambush predators native to <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakaas">Zakaas</a>. They are the natural predators of the <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakasi">Zakasi</a>, to whom they are distantly related. 
 
-Originally dwelling in caves at the border between the tunnels of the hollow continents and the Zakaas Deeps, they have since spread out, following the _skrirr_ to the continent interiors, The Deeps, and even the stars. As the Skirriashi have grown more intelligent, they have managed to overcome their predatory instincts sufficiently to integrate, more or less, with the civilization of their prey.
+Originally dwelling in underground seas and the tidal caves at the edges of the hollow continents, they have since spread out, following the _skrirr_ to the continent interiors, The Deeps, and even the stars. As the Skirriashi have grown more intelligent, they have managed to overcome their predatory instincts sufficiently to integrate, more or less, with the civilization of their prey.
 
 **Physiology**<br>
 Skirriashi are warm-blooded amphibious carnivores adapted to hunt in low-light or lightless environments. They breathe through their nostrils while on land, and filter dissolved sulphur dioxide from the water via specialized pores on their necks.
@@ -40,7 +40,7 @@ Skirriashi are solitary and territorial in the extreme and will not tolerate the
 
 Skirriashi retain the mindset of their ambush predator ancestors, willing to lurk for weeks or months for prey to come in reach. This tendency manifests in modern skirriashi as a boundless, sinister patience. Just as they scheme and plot for advantage over the course of decades or even centuries, Skirriashi will also brood upon slights and injuries until the chance for retribution arises. 
 
-Despite their anti-social and individualist nature, Skirriashi acknowledge the advantages of civilization and science as discovered by the zakasi and grudgingly seek to integrate with them.
+Despite their anti-social and individualist nature, Skirriashi acknowledge the advantages of civilization and science as discovered by the zakasi and grudgingly seek to integrate with them. They have never accepted the short-lived, scavenging zakasi as equals, however, and treat them as expendable at best.
 
 
 
