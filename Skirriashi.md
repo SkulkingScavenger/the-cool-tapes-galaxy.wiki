@@ -17,7 +17,7 @@ Skirriashi are warm-blooded amphibious carnivores adapted to hunt in low-light o
 
 Skirriashi flesh is thick, elastic, and rubbery yet strangely translucent, with patches of straggly, pressure-sensitive hair. Their bodies are long and eel-like. A ridge of flexible sensory spines runs along their spine to the crest of their head, the foremost of which terminates in a bio-luminescent node.
 
-Their their spinal columns are complex, composed of three interlocking helixes and surrounded by dense cartilage and specialized muscles. By extending or tightening their spines, skirriashi can achieve nearly boneless flexibility or solidity on par with large terrestrial organisms. 
+Their spinal columns are complex, composed of three interlocking helixes and surrounded by dense cartilaginous muscle. By extending or tightening their spines, skirriashi can achieve nearly boneless flexibility or solidity on par with large terrestrial organisms. 
 
 Skirriashi possess two sets of bony limbs, one for tool manipulation and one for locomotion. Both hands and feet are webbed for use in aquatic environments, although in this case the legs are secondary to the tail which provides the primary motive force. The tail is powerful and terminates in a bio-luminescent node used for navigation and for luring in certain kinds of prey.
 
