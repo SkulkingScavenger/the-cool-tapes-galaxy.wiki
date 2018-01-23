@@ -10,7 +10,7 @@
 
 The Skirriashi are sentient ambush predators native to <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakaas">Zakaas</a>. They are the natural predators of the <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakasi">Zakasi</a>, to whom they are distantly related. 
 
-Originally dwelling in caves at the border between the tunnels of the hollow continents and the Zakaas Deeps, they have since spread out, following their prey to the interior, the Inner Seas, and even the stars. As the skirriashi have grown more intelligent, they have managed to overcome their predatory instincts sufficiently to integrate, more or less, with the civilization of their prey.
+Originally dwelling in caves at the border between the tunnels of the hollow continents and the Zakaas Deeps, they have since spread out, following the _skrirr_ to the interior, the Inner Seas, and even the stars. As the skirriashi have grown more intelligent, they have managed to overcome their predatory instincts sufficiently to integrate, more or less, with the civilization of their prey.
 
 **Physiology**<br>
 Skirriashi are warm-blooded amphibious carnivores adapted to hunt in low-light or lightless environments. They breathe through their nostrils while on land, and filter dissolved sulphur dioxide from the water via specialized pores on their necks.
