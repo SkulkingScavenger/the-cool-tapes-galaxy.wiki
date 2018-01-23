@@ -6,7 +6,7 @@
 **Respiration**: Ammonia<br>
 **Height**: 134 cm<br>
 **Mass**: 54 kg<br>
-**Voice**: General Grievous<br>
+**Voice**: General Grievous from starwars<br>
 
 The Zishras became a species when Zishra, the eternally reborn and master of all science, wiped out the rest of his species, whose name has since been lost to time.
 
