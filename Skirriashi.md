@@ -15,7 +15,7 @@ Originally dwelling in caves at the border between the tunnels of the hollow con
 **Physiology**<br>
 Skirriashi are warm-blooded amphibious carnivores adapted to hunt in low-light or lightless environments. They breathe through their nostrils while on land, and filter dissolved sulphur dioxide from the water via specialized pores on their necks.
 
-Skirriashi flesh is thick, elastic, and rubbery yet strangely translucent, with patches of straggly, pressure-sensitive hair. Their bodies are long and eel-like. a ridge of flexible sensory spines runs along their spine to the crest of their head, the foremost of which terminates in a bio-luminescent node.
+Skirriashi flesh is thick, elastic, and rubbery yet strangely translucent, with patches of straggly, pressure-sensitive hair. Their bodies are long and eel-like. A ridge of flexible sensory spines runs along their spine to the crest of their head, the foremost of which terminates in a bio-luminescent node.
 
 Their their spinal columns are complex, composed of three interlocking helixes and surrounded by dense cartilage and specialized muscles. By extending or tightening their spines, skirriashi can achieve nearly boneless flexibility or solidity on par with large terrestrial organisms. 
 
@@ -23,7 +23,7 @@ Skirriashi possess two sets of bony limbs, one for tool manipulation and one for
 
 In addition to these true limbs, the Skirriashi possess two pairs of prehensile tentacles extending from their upper backs. The dominant pair terminate in powerful grasping pincers and can grow up to 5 meters in length. The inferior pair are slightly shorter and are tipped with bio-luminescent nodes. Both are capable of grasping objects, but the former are thick and muscular while the latter are thin and unsuited for applying force. Neither are dexterous enough for fine manipulation.
 
-Skirriashi are extremely durable and resilient, and, granted sufficient biomatter, almost unlimited capacity for self-repair. Full regeneration of amputated limbs and organs may take days or weeks, but even the most severe flesh wounds heal over in minutes. Damage to bones triggers an immediate growth of cartilaginous material which allows them to function while the osseous material reconstructs. They possess secondary hearts and their gastrointestinal linings are composed of multiple layers of alternating tissue and kinetically resistant self-sealing mucus.
+Skirriashi are extremely durable and resilient, and, granted sufficient biomatter, possess almost unlimited capacity for self-repair. Full regeneration of amputated limbs and organs may take days or weeks, but even the most severe flesh wounds heal over in minutes. Damage to bones triggers an immediate growth of cartilaginous material which allows them to function while the osseous material reconstructs. They possess secondary hearts and their gastrointestinal linings are composed of multiple layers of alternating tissue and kinetically resistant self-sealing mucus.
 
 <img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/skirriashi-and-zakasi.png" alt="skirriashi"  height="500" align="left">
 
