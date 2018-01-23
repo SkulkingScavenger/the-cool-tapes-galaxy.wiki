@@ -25,7 +25,7 @@ In addition to these true limbs, the Skirriashi possess two pairs of prehensile 
 
 Skirriashi are extremely durable and resilient, and, granted sufficient biomatter, almost unlimited capacity for self-repair. Full regeneration of amputated limbs and organs may take days or weeks, but even the most severe flesh wounds heal over in minutes. Damage to bones triggers an immediate growth of cartilaginous material which allows them to function while the osseous material reconstructs. They possess secondary hearts and their gastrointestinal linings are composed of multiple layers of alternating tissue and kinetically resistant self-sealing mucus.
 
-<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/skirriashi-and-zakasi.png" alt="skirriashi"  height="300" width="400" align="right">
+<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/skirriashi-and-zakasi.png" alt="skirriashi"  height="600" width="800" align="left">
 
 
 **Senses**<br>
