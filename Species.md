@@ -9,6 +9,7 @@ A list of sentient/pseudo-sentient/generally-interesting species known to inhabi
 <li><a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zishras">Zishras</a></li>
 <li><a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Skobble">Skobble</a></li>
 <li><a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Hieropunchies">Hieropunchies</a></li>
+<li><a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Skin-Collectors">Skin Collectors</a></li>
 <li><a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Sekorai">Sekorai</a></li>
 <li><i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Ululek">Ululek</i></li>
 <li><a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Skirriashi">Skirriashi</a></li>
