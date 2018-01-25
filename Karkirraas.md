@@ -20,7 +20,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakasi-Clans">Zakasi Clans</a><br>
 
 **Description**<br>
-Karkirraas V is a dark and toxic planet with oceans of sulphuric acid and an atmosphere dense enough to block out the light from its star. Because of its proximity to zakaas and the fact that its atmosphere is naturally high in sulphides and sulphur-dioxide, it was an early target for <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakasi">Zakasi</a> infestation.
+Karkirraas V is a dark and toxic planet with oceans of sulphuric acid and an atmosphere dense enough to block out the light from its star. Because of its proximity to <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakaas">Zakaas</a> and the fact that its atmosphere is naturally high in sulphides and sulphur-dioxide, it was an early target for <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakasi">Zakasi</a> infestation.
 
 **Geology**<br>
 Karkirraas has highly active plate tectonics but surface eruptions are rare due to the proliferation of geothermal vents that act as natural pressure valves. These commonly overlap with acid-oceans or underground acid-lakes, resulting in towering geysers of acid. The planet's continents are small and rich in heavier elements.
@@ -29,7 +29,7 @@ Karkirraas has highly active plate tectonics but surface eruptions are rare due 
 Karkirraas' high levels of geothermal activity have allowed chemosynthetic extremophiles to thrive even in the absence of sunlight. These in turn form the root of the planet's foodchain. The planet's native inhabitants are relatively small. the largest are grazing invertebrates that travel between geysers in search of acidophilic fungus. The planet is also home to leaping, insectlike predators and airborne parasites. The seas have not been thoroughly explored, but there have been sightings of giant worm-like organisms, possibly related to small acidotrophic worms found in the planet's underground lakes.
 
 **Zakasi Colonies**<br>
-Several Zakasi _Skrirr_ have established _Virr_ on Karkirraas. Its hot and acidic environment is similar to the Hollow Continents of Zakaas, though the scarcity of liquid water has inhibited their spread and the introduction of non-native species. The colonies' primary exports are liquid fuel, steel, uranium and other industrially valuable metals. These are transported to the planet's moons, enabling passing <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/starcrawler">starcrawlers</a> to easily refuel without specialized equipment for transporting resources through the planet's harsh atmosphere.
+Several Zakasi _Skrirr_ have established _Virr_ on Karkirraas. Its hot and acidic environment is similar to the Hollow Continents of Zakaas, though the scarcity of liquid water has inhibited their spread and the introduction of non-native species. The colonies' primary exports are liquid fuel, steel, uranium and other industrially valuable metals. These are transported to the planet's moons, enabling passing <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakasi-Starcrawler">starcrawlers</a> to easily refuel without specialized equipment for transporting resources through the planet's harsh atmosphere.
 
 
 <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Planets">Back to Planets Home</a>
