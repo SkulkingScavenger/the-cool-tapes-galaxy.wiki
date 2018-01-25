@@ -9,6 +9,8 @@ Planets, Planetoids, Major Moons, and other Habitable Masses in the Cool Tapes G
 <li><i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Grognarius">Grognarius</i></li>
 <li><i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Vidraxas">Vidraxas</i></li>
 <li><i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Sharaag">Sharaag</i></li>
+<li><a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Karkirraas">Karkirraas</a></li>
+<li><i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Arrikshaar">Arrikshaar</i></li>
 <li><i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Mimeosphere">Mimeosphere</i></li>
 <li><i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Clownstar-Beta">Clownstar-Beta</i></li>
 </ul>
