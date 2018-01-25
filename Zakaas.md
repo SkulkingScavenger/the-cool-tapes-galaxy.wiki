@@ -20,7 +20,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakasi-Clans">Zakasi Clans</a><br>
 
 **Description**
-The crust of Zakaas II is primarily composed of basalt, sulfur, and liquid water. It has a weak magnetic field and its atmosphere is composed of a thin layer of sulfates and water vapor, leaving the surface exposed to heavy solar radiation. For this reason, as well as extremely low night temperatures, what little solid land is exposed to the surface is inhabited only by tiny radiation resistant extremophiles. The bulk of Zakaas' megafauna exists in the deep sea or in the tunnel networks left from ancient volcanic activity.
+The crust of Zakaas II is primarily composed of basalt, sulfur, and liquid water. It has a weak magnetic field and its atmosphere is composed of a thin layer of sulfates and water vapor, leaving the surface exposed to heavy solar radiation. For this reason, as well as extremely low night temperatures, what little solid land is exposed to the surface is inhabited only by tiny radiation resistant extremophiles. The bulk of Zakaas' megafauna exists in the deep sea or in the Hollow Continents, vast tunnel networks created by ancient volcanic activity.
 
 <img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakaas-horizon.png" alt="zakaas horizon"  height="300" width="400" align="left">
 
