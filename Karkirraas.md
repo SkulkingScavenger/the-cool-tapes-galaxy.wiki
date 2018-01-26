@@ -36,7 +36,7 @@ Karkirraas' high levels of geothermal activity have allowed chemosynthetic extre
 Several Zakasi _Skrirr_ have established _Virr_ on Karkirraas. Its hot and acidic environment is similar to the Hollow Continents of Zakaas, though the scarcity of liquid water has inhibited their spread and the introduction of non-native species. The colonies' primary exports are liquid fuel, steel, uranium and other industrially valuable metals. These are transported to the planet's moons, enabling passing <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakasi-Starcrawler">starcrawlers</a> to easily refuel without specialized equipment for transporting resources through the planet's harsh atmosphere.
 
 **Moons**<br>
-Due to the prevalence of sulphuric acid in the atmosphere, shuttles and equipment must be composed of specialized compounds to resist corrosion. To save bother, terrestrial colonies ship ore and fuel to the less reactive moon's before hand. Rikizir and Jikirra have been heavily colonized and serve as orbital space-stations. 
+Due to the prevalence of sulphuric acid in the atmosphere, shuttles and equipment must be plated with corrosion resistant alloys if they are to last. To save bother, terrestrial colonies ship ore and fuel to the less reactive moon's before hand. Rikizir and Jikirra have been heavily colonized and serve as orbital space-stations. 
 
 Azarra and Yahirra are remarkable for their high levels of radioactive fuel. Azarra is so radioactive that it glows even in the absence of reflected sunlight. The high levels of ionizing radiation make them hazardous for organic life, but the value of the radioactive fuels are such that many risk manned operations in order to stake their claims.
 
