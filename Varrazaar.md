@@ -20,11 +20,11 @@
 Varrazaar III is a foggy ocean world. Its relatively mild climate and oceans of water make it a hospitable world for many carbon-based lifeforms. However, despite its general habitability the planet was first colonized by the sulphur-breathing <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakasi">zakasi</a>, who use it as a staging ground for  their piratical activities.
 
 **Geology**<br>
-Varrazaar's atmosphere is composed primarily of nitrogen, carbon, and oxygen, including dioxide produced by photosynthetic organisms and large quantities of water vapor. The thick atmosphere and strong ocean currents keep the planet's temperature extremely stable.
+Varrazaar's atmosphere is notoriously murky and temperamental. The planet is known for its dramatic and frequent storms, some of which may last for years. When the storms and rains abate, it is usually to be replaced by blankets of impenetrable fog. On the other hand, the thick atmosphere and strong ocean currents keep the planet's temperature extremely stable.
 
-The planet's surface is 96% submerged, the remaining 4% consisting of islands scattered about on tectonic fault-lines. These islands are effectively the peaks of marine mountains, and many are volcanically active.
+96% of the planet's surface is submerged, the remaining 4% consisting of islands scattered about on tectonic fault-lines. These islands are effectively the peaks of marine mountains, and many are volcanically active.
 
-Besides the planet's vast liquid oceans, the Varrazaar's most notable feature is a layer of metallic alloys formed just below the planet's surface. This layer acts as a natural thermo-electric generator, cooling the surface and heating the core. 
+The planets oceans are wide and deep. 
 
 **Ecology**<br>
 Despite the planet's desolate appearance, Varrazaar is a relatively hospitable world. It's plant-life is not visually striking but it is sufficient to support a fairly vigorous ecosystem.
