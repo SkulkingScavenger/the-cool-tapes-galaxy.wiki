@@ -1,4 +1,4 @@
-<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/arrikshaar.png" alt=""  height="300" width="300" align="right">
+<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakaas.png" alt=""  height="300" width="300" align="right">
 
 **Radius**: 9421 km<br>
 **Mass**: 6.83×10^24 kg<br>
