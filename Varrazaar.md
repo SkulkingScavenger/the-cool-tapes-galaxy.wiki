@@ -1,4 +1,4 @@
-<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/varrazaar.png" alt="varrazaar"  height="300" width="300" align="right">
+<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/arrikshaar.png" alt="varrazaar"  height="300" width="300" align="right">
 
 **Radius**: 6786 km<br>
 **Mass**: 4.77×10^24 kg<br>
@@ -27,11 +27,9 @@ Varrazaar's atmosphere is notoriously murky and temperamental. The planet is kno
 The planets oceans are wide and deep. 
 
 **Ecology**<br>
-Despite the planet's desolate appearance, Varrazaar is a relatively hospitable world. It's plant-life is not visually striking but it is sufficient to support a fairly vigorous ecosystem.
+Despite dense cloud-cover, Varrazaar's foodchain is based on photosynthetic protozoans. the sheer density of these organisms is sufficient to provide energy for even the greatest of the planet's deep-sea leviathans.
 
-Because water, carbon-dioxide and sunlight are all available on Varrazaar's surface, photosynthetic organisms have become the world's dominant carbon-fixers. The vast bulk of these are marine single-cell organisms. 
-
-As few islands are large enough to fully sustain independent populations, terrestrial lifeforms are usually amphibious, resting on land, away from the larger predators, and returning to the sea to feed. 
+As few islands are large enough to fully sustain independent populations, terrestrial lifeforms are usually amphibious, resting on land, away from the larger predators, and returning to the sea to feed.
 
 
 
