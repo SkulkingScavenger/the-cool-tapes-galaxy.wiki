@@ -9,7 +9,7 @@
 **Mass**: 50-???kg<br>
 **Voice**: Zasz from Starcraft<br>
 
-Sekorai are bizarre cosmic sentients who drift upon the solar winds. The sekor rarely speak of their homeworld, but when they do, they describe it as a black and lightless sphere of writhing life. They refer to it Sharaag, the Lightless Star, or the Living Star. If it has ever been discovered, it's discoverer has not lived to tell of it. 
+Sekorai are bizarre cosmic sentients who drift upon the solar winds. The sekor rarely speak of their homeworld, but when they do, they describe it as a black and lightless sphere of writhing life. They refer to it as Sharaag, the Lightless Star, or the Living Star. If it has ever been discovered, it's discoverer has not lived to tell of it. 
 
 **Physiology**<br>
 Sekorai are formed of a strange, fungal material oily in appearance yet spongy to the touch. It is bizarrely strong yet rare, and even the largest (there appears to be no limit to their size) weigh surprisingly little. They do not breathe, and can survive in dead-space seemingly indefinitely. Their cells are long and fibrous, rather than spherical. 
