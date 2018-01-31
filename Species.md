@@ -17,4 +17,5 @@ A list of sentient/pseudo-sentient/generally-interesting species known to inhabi
 <li><a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Skirriashi">Skirriashi</a></li>
 <li><i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Mimes-and-Clowns">Mimes and Clowns</i></li>
 <li><i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Tu'Di">Tu'Di</i></li>
+<li><i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Desert-Nomad-Race">Desert Nomad Race</i></li>
 </ul>
