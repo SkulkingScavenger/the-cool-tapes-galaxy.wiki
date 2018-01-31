@@ -7,5 +7,6 @@
   <dt><a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Ships">Ships</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Stations">Stations</a></dt>
   <dt><a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Technologies">Technologies</a></dt>
+  <dt><a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Diseases">Diseases</a></dt>
 </dl>
 
