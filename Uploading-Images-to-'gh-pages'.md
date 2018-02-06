@@ -29,4 +29,6 @@ NOTE: The following instructions use terminal commands. If you're using a GUI cl
 `git push`<br>
 
 once github has finished processing (may take a few minutes) your picture will be available at<br>
-https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/whatever-you-named-your-picture.png
+`https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/whatever-you-named-your-picture.png`
+
+<a herf="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Guides">Back to Guides Home</a>
