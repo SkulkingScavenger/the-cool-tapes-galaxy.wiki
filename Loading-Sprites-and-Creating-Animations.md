@@ -46,3 +46,4 @@ so for instance an animation called "idle2" for an organ named "Large Jointed Ar
 
 all file names ever should be lowercase only
 
+<a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Guides">Back to Guides Home</a>
