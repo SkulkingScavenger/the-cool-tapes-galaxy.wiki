@@ -11,3 +11,5 @@ Now you've got everything open. Do not be frightened by the overwhelming majesty
 What you want is files > Build Settings. You can do files > Build-and-Run if you want to test/play the game.
 
 Once you've built it, there should be a "Build" folder in the project root, open that to find the .exe, the player.dll and the data folder. the exe needs to be in the same folder as those other things to run.
+
+<a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Guides">Back to Guides Home</a>
