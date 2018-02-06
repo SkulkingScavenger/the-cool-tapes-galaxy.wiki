@@ -39,3 +39,5 @@ Did you get an error? Time to email SkulkingScavenger@gmail.com because there's 
 
 Did you make a mistake? ie, pushed the wrong files, pushed the right files to the wrong branch etc. etc.
 See the paragraph above, or if its a simple thing just start over.
+
+<a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Guides">Back to Guides Home</a>
