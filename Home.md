@@ -10,6 +10,6 @@ This is a 100% collaborative telephone-gamey project and its under version contr
 
 Adding content for Lore is the main thing. Text, graphics, etc.  Improving existing content is also appreciated. 
 
-If you're making something completely new, (as opposed to adding more/better stuff an existing thing) make a new page for it. The main thing to remember while doing this is to add links to your new page so people can find it. If you add a species, add a link in the species homepage etc. 
+If you're making something completely new, (as opposed to adding more/better stuff for an existing thing) make a new page for it. The main thing to remember while doing this is to add links to your new page so people can find it. If you add a species, add a link in the species homepage etc. 
 
 If you have a picture and don't know how to add it, consult the <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Adding-Images">Guide to Adding Images</a>.
