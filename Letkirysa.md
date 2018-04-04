@@ -12,8 +12,6 @@ The Letkirysa claim to have evolved from a more terrestrial organism (Zemkirysa)
 **Physiology**<br>
 Letkirysa are warm-blooded subterranean sentients. They have two pairs of limbs, the larger set is webbed and suitable for flight, while the smaller, hind pair is capable of fine tool manipulation. Letkirysa are able to navigate comfortably in the open atmosphere or across most porous surfaces. 
 
-<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/letkirysa-armored.png" alt=""  height="300" width="300" align="left">
-
 **Senses**<br>
 As a primarily subterranean species, Letkirysa navigate primarily by echolocation, but have rudimentary eyes. Their large ears can detect sounds within double the range of humans. The extreme sensitivity of their ears makes deafness a serious concern, but this is offset by both protective mechanisms and the ability to regenerate damage to the ears.
 
