@@ -1,4 +1,8 @@
-The Letkirysa have developed a unique social system since leaving their home planet Kriys. Scientifically referred to as the Letkirysa Corporation nearly the entire species coalesced to form an incorporated entity known as North Shore, occasionally stylized as NorthShore or abbreviated NS. 
+Language: Letkirysian<br>
+Primary Species: <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Letkirysa">Letkirysa</a><br>
+Capital World: <i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakaas">Various</i><br>
+
+The <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Letkirysa">Letkirysa</a> have developed a unique social system since leaving their home planet Kriys. Scientifically referred to as the Letkirysa Corporation nearly the entire species coalesced to form an incorporated entity known as North Shore, occasionally stylized as NorthShore or abbreviated NS. 
 
 The company is divided into several divisions, each specializing in a specific industry, technology, or some aspect of running the company. The smallest of these divisions, Known simply as Admin (Letkirysian: Rávce), acts as a form of government. Admin is responsible for managing not only the direction of the company and its component divisions but the direction of the species as a galactic people. The admin division population is estimated at between 25,000 and 38,000 individuals. 
 
