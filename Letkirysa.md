@@ -1,7 +1,7 @@
 <img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/letkirysa.png" alt=""  height="300" width="300" align="right">
 
 **Homeworld**: <i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Kriys">Kriys</i><br>
-**Culture**: <i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Letkirysa-Corporations">Letkirysa Corporations</i><br>
+**Culture**: <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Letkirysa-Corporations">Letkirysa Corporations</a><br>
 **Thermal Regulation**: endotherm<br>
 **Respiration**: Dioxide<br>
 **Height**: 90-100cm<br>
