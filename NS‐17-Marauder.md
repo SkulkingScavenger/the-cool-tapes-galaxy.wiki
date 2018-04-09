@@ -10,7 +10,7 @@ The NS-17 'Marauder' is a burst rifle developed by <a href="https://github.com/S
 **Development**<br>
 The Marauder was developed by North Shore for use by the Space Zakasi.
 
-##### Specifications
+### Specifications
 **Caliber:** 0.17” Hyper Velocity ammunition<br>
 **Bullet Weight:** 30 grains<br>
 **Muzzle Velocity:** 6100fps (2km/s)<br>
