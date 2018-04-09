@@ -7,10 +7,11 @@
 **Height**: 90-100cm<br>
 **Mass**: 25-30kg<br>
 
+Letirysa are an interstellar race of small flying subterranean sentients notorious for their calculating mentality and role in the interstellar arms trade.
 The Letkirysa claim to have evolved from a more terrestrial organism (Zemkirysa) from whom they split off in ancient times. The exact reasons for the break off is debated but most inhabitants of the galaxy are primarily familiar with the interstellar Letkirysa.
 
 **Physiology**<br>
-Letkirysa are warm-blooded subterranean sentients. They have two pairs of limbs, the larger set is webbed and suitable for flight, while the smaller, hind pair is capable of fine tool manipulation. Letkirysa are able to move comfortably in the open atmosphere or across most porous surfaces. Like terrestrial mammals Letkirysa give birth to live young. However, Unlike mammals the species does not nurse its young. Instead, they're born with the natural instinct to scavenge food. 
+Letkirysa are warm-blooded subterranean sentients. They have two pairs of limbs, the larger set is webbed and suitable for flight, while the smaller, hind pair is capable of fine tool manipulation. Letkirysa are able to move comfortably in the open atmosphere or across most porous surfaces. Like terrestrial mammals Letkirysa give birth to live young. However, Unlike mammals the species does not nurse its young. Instead, Letkirysa infants are capable of independent flight and navigation within a few hours of birth and instinctively scavenge for food. 
 
 **Senses**<br>
 Having originated as a subterranean species, Letkirysa navigate mainly by echolocation, but have rudimentary eyes. Their large ears can detect sounds within roughly double the range of humans or approximately 10hHz to 44kHz. In addition to their standard hearing range the species has an additional band of sensitivity at 110kHz and 201kHz, the frequencies used for echolocation . The extreme sensitivity of their ears makes hearing damage a serious concern, but this is offset by both evolved and engineered protective mechanisms as well as the ability to regenerate damage to certain parts of the inner ear. 
