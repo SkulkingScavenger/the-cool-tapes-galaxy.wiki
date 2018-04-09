@@ -10,7 +10,14 @@ The NS-17 'Marauder' is a burst rifle developed by <a href="https://github.com/S
 **Development**<br>
 The Marauder was developed by North Shore for use by the Space Zakasi.
 
-**Specifications**<br>
-
+##### Specifications
+**Caliber:** 0.17” Hyper Velocity ammunition<br>
+**Bullet Weight:** 30 grains<br>
+**Muzzle Velocity:** 6100fps (2km/s)<br>
+**Muzzle Energy:** <br>
+**Recoil Energy:**<br>
+**Armor Penetration:** Level IV+ Ballistic armor<br>
+**Action:** Electronically Assisted Short Recoil Rotary Action <br>
+**Magazine Capacity:** 25, 30, 60, 120<br>
 
 <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Technologies">Back to Technologies Home</a>
