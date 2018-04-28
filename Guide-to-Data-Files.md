@@ -11,7 +11,7 @@ Datafiles can be found in **Assets/Resources/Text**
 
 While Data Files use a structured description method (XML to be specific) capable of being read by a machine, they contain only data, as opposed to scripts, which contain actual game logic, and is much less difficult to read and write. Essentially, a datafile is a list of items and their attributes.
 
-#### Syntax
+### Syntax
 **XML** uses two basic structures to describe entities: **Nodes** and **Attributes**
 
 Nodes are composed of pairs of opening and closing tags. a tag is composed of an identifier inside **angle brackets**, where the opening tag has the identifier immediately after the first `<` and the closing tag has the matching identifier after a `</`.
@@ -45,3 +45,4 @@ ex 3.<br>
 >
 </characterNode>
 ```
+<a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Guides">Back to Guides Home</a>
