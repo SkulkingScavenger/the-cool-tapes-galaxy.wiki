@@ -49,4 +49,5 @@ ex 3.<br>
 The cool tapes uses an ever-growing number of specific nodes. I don't have a full list yet. In the meantime, look at existing patterns for guidance. When adding new organs for instance, use the same nodes and attributes in use by existing organs. 
 
 Also, try to keep some modicum of organization (don't put a new type of ship in the "planets.xml" file). some of these files get quite long and it can be hard to find things sometimes.
+
 <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Guides">Back to Guides Home</a>
