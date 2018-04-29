@@ -9,5 +9,6 @@
   <dd><a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Loading-Sprites-and-Creating-Animations">Loading Sprites and Creating Animations</a></dd>
   <dd><a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Guide-to-Data-Files">Guide to Data Files</a></dd>
 <dt>Game Contribution Guides For Programmers</dt>
-**Coming Soon**
+  <dd><a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Coding-Standards">Coding Standards</a></dd>
+
 </dl>
