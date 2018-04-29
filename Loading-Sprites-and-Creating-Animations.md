@@ -10,7 +10,11 @@ Now to actually do stuff, you need to adjust some settings in the editor. If you
 
 Open the **Project Viewer** in Unity (usually starts at the bottom of the editor) which is basically a souped up file explorer. Find your Sprite (the image you loaded). Click the image and its settings should appear in the **Inspector Window**
 
+<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/sprite_inspector_guide.png" alt="Figure 1">
+
 By default your Sprite will have a type of `single sprite`. Click the dropdown and change this to `multiple`. This will unlock the **Edit Sprite Button**. Click it to open the **Sprite Editor** window.
+
+<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/sprite_editor_guide.png" alt="Figure 1">
 
 The Sprite Editor can do lots of things but if you did like I said and made a uniform grid you can use the **slice** tool at the top of the window to automatically break the spritesheet into its component cells.
 
