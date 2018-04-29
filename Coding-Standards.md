@@ -15,7 +15,8 @@ class CustomClass : NetworkBehaviour {
 public void MyFunction(){
 }
 
-//in defiance of unity's example, fields are camelCased because as far as the user is concerned, they're variables
+// In defiance of unity's example, fields are camelCased
+// As far as the user needs to know, they're variables
 public int segmentLength {get {return max - min;} set{max = value + min;}}
 
 //folder and script names are Capitalized
@@ -34,9 +35,9 @@ if (shouldDoThing) {
 //Do not leave commented out code. We have version control for a reason
 //Try to keep code sufficiently readable that comments are not necessary
 /*
-* if comments are necessary, they should state clearly their reason for being and under what 
-* circumstances they should be updates or removed.
-* Use common sense and correct english
+* if comments are necessary, they should state clearly their reason for being
+* and under what circumstances they should be updates or removed.
+* Use common sense and correct English
 */
 
 ```
