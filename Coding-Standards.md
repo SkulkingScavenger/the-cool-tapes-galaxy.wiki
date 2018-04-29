@@ -65,3 +65,4 @@ UI elements and networkBehaviours have certain standards enforced by the engine.
 ### Multiplayer Concerns
 Keep in mind that this is a multiplayer game. Serious concessions must be made to networking concerns, even at the expense of other standards. All objects and datastructures that interact with the world (that could possibly cause desyncs) must have methods that will allow the server to keep them synchronized. Be sure you thoroughly understand unity networking concepts such as CMD commands and clientRPCs.
 
+<a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Guides">Back to Guides Home</a>
