@@ -1,6 +1,8 @@
 ![space zakasi](https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/space-zakasi.png)
 ![space zakasi](https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakasi-armor.png)
+![space zakasi high engineer](https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakasi-high-engineer.png)
 ![space zakasi](https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakasi-ambush.png)
+![space zakasi](https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakasi-vs-skirriashi.png)
 ![space zakasi](https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakasi-reference-0.png)
 ![space zakasi](https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakasi-reference-1.png)
 ## Zakasi Technology
@@ -11,6 +13,7 @@
 ![space zakasi](https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakasi-fighter.png)
 ![space zakasi](https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakasi-wavecrawler.png)
 ![space zakasi](https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakaas-city.png)
+![raichikasi portal](https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/raichikasi-portal.png)
 ## Zakasi Homeworld
 ![space zakasi](https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakaas.png)
 ![space zakasi](https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/zakaas-horizon.png)
