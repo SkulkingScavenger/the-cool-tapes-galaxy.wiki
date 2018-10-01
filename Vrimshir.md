@@ -1,0 +1,7 @@
+**Physiology**<br>
+The earliest ancestors of the Vrimshir were fungal colonies similar to slime molds. These eventually became the dominant life-form on Vrimsh, overtaking the invertebrate megafauna after integrating with symbiotic mycelia-based static organisms, which provided the structural support needed to evolve rapid ambulation by tissue contraction. This family continues to dominate the ecology of modern Vrimsh. The Vrimshir themselves evolved from an advanced bog predator with a highly specialized set of distributed nerve ganglia. These squidlike creatures had evolved to prey on hard-shelled snail-like omnivores that had become overpopulated in the southern Vrimshi bogs. due to the soft, spongy flesh of the bog-predators, the spherical shells had defeated conventional predation tactics until a set of mushroom-squid arose with sufficient organization to utilize natural tools. this was the first step towards the evolution of sentience, which accelerated as more advanced brains enabled the creatures to grow smaller and more nimble while still holding the edge in territorial conflicts. 
+
+
+**Psychology**<br>
+
+<a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Species">Back to Species Home</a>
