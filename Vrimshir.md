@@ -1,3 +1,14 @@
+<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/vrimshir.png" alt=""  height="300" width="300" align="right">
+
+**Homeworld**: <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Vrimsh">Vrimsh</a><br>
+**Culture**: <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Vrimshir-Colonies">Vrimshir Colonies</a><br>
+**Thermal Regulation**: ectotherm<br>
+**Respiration**: Carbon Dioxide<br>
+**Diameter**: 100-130cm<br>
+**Mass**: 30-45kg<br>
+**Voice**: someone gargling mud<br>
+
+
 **Evolution**<br>
 The earliest ancestors of the Vrimshir were fungal colonies similar to slime molds. These eventually became the dominant life-form on Vrimsh, overtaking the invertebrate megafauna after integrating with symbiotic mycelia-based static organisms, which provided the structural support needed to evolve rapid ambulation by tissue contraction. This family continues to dominate the ecology of modern Vrimsh. The Vrimshir themselves evolved from an advanced bog predator with a highly specialized set of distributed nerve ganglia. These squidlike creatures had evolved to prey on hard-shelled snail-like omnivores that had become overpopulated in the southern Vrimshi bogs. due to the soft, spongy flesh of the bog-predators, the spherical shells had defeated conventional predation tactics until a set of mushroom-squid arose with sufficient organization to utilize natural tools. this was the first step towards the evolution of sentience, which accelerated as more advanced brains enabled the creatures to grow smaller and more nimble while still holding the edge in territorial conflicts. 
 
@@ -34,6 +45,6 @@ It should be noted that due to evolutionarily conserved pheromone signalling pro
 **Psychology**<br>
 Modern Vrimshir are considered notable in the interstellar community for their dedication to the pursuit of knowledge and belief in the efficacy of iterative improvement and rationality. They are stereotyped as dispassionate, curious, cautious, and somewhat obsessive. Though often single-minded and enamoured with the concept of efficiency, they are not considered hard-working, and they have a tendency to tire easily. 
 
-Modern Vrimshir societies are founded on rational principles of optimized individual and group welfare. The dominant social theories have fluctuated over the millenia, but modern vrimshir have considered the principles of non-violent in-group competition, meritocracy, policies of iterative improvement, and individual-communal balance to be paradigmatic since before their interstellar phase. In keeping with these principles, they eschew monolithic empires in favor of self-sustaining and self-governing colonies with the the ability to flexibly augment or improve social policies in light of new data, including favorable or unfavorable results obtained by those of their sister-colonies. Thus vrimshir societies vary considerably in 
+Modern Vrimshir societies are founded on rational principles of optimized individual and group welfare. The dominant social theories have fluctuated over the millenia, but modern vrimshir have considered the principles of non-violent in-group competition, meritocracy, policies of iterative improvement, and individual-communal balance to be paradigmatic since before their interstellar phase. In keeping with these principles, they eschew monolithic empires in favor of self-sustaining and self-governing colonies with the the ability to flexibly augment or improve social policies in light of new data, including favorable or unfavorable results obtained by those of their sister-colonies. Thus vrimshir societies vary considerably in specifics but tend to even out over time.
 
 <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Species">Back to Species Home</a>
