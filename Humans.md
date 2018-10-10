@@ -1,4 +1,4 @@
-<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/space-zakasi.png" alt="zakasi"  height="300" width="300" align="right">
+<img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/human.png" alt=""  height="300" width="300" align="right">
 
 **Homeworld**: <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Huma">Huma</a><br>
 **Culture**: <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Human-Nationalities">Human Nationalities</a><br>
