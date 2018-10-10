@@ -1,7 +1,7 @@
 <img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/saedra.png" alt=""  height="300" width="300" align="right">
 
 **Homeworld**: <i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Saedrun">Saedrun</i><br>
-**Culture**: <i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Saedra-Empire">Saedra Empire</i><br>
+**Culture**: <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Saedra-Empire">Saedra Empire</a><br>
 **Thermal Regulation**: endotherm (organic refrigeration)<br>
 **Respiration**: Krebs Cycle (dioxide + glucose)<br>
 **Height**: 180-190cm<br>
