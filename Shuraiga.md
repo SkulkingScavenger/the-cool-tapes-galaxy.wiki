@@ -19,6 +19,7 @@ Shuraiga skeletons are mainly cartilaginous, with the exceptions of their craniu
 
 Shuraiga skin is loose and smooth, satin-ish when damp, and leathery when dry. It contains a series of glands from which they can secrete a particularly clingy and viscous slime in thick layers. This bio-slime is used commonly in their day-to-day life, as an adhesive in air or as a lubricant in liquid or moist environments. When dried it becomes sticky and hard, with a natural strength comparable to rubber. It can be further treated by various means to produce other industrially useful materials, including substitutes for glass or plastic.
 
+Shuraiga breathe through their skin. The surface area afforded by their vast bodies and broad, flattened "hood" allow them to maintain sufficient oxygen levels to sustain higher brain functioning even in low-oxygen areas.
 
 **Senses**<br>
 Shuraiga rely primarily on smell, touch, and the presence of electrical fields to navigate the cramped corridors of their ships. They have poor but functional vision, and decent hearing in marine environments. they possess pressure-sensitive lateral lines that function best in liquid.
