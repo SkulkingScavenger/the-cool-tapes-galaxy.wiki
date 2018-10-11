@@ -1,6 +1,6 @@
 Language: Various<br>
 Primary Species: <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Shuraiga">Shuraiga</a><br>
-Capital World: <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakaas">Zakaas</a><br>
+Capital World: <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Argatha">Argatha</a><br>
 
 
 
