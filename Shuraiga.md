@@ -9,7 +9,7 @@
 **Voice**: zerg overlords from starcraft<br>
 
 **Physiology**<br>
-Shuraiga are massive wormlike predators that share traits with both lampreys and stunfish. Their bodies are long and finned. Their thorax is vertically flattened like a ray, with a central bulge housing their bio-electric generators. They are amphibious but dehydrate quickly in dry environments. They are most comfortable in marine environments.
+Shuraiga are massive wormlike predators that share traits with both lampreys and stunfish. Their bodies are long and finned. Their thorax is vertically flattened like a ray, providing additional surface area for aquatic breathing and aid in swimming. They are amphibious but dehydrate quickly in dry environments, and are much slower on land. They are most comfortable in marine environments.
 
 Shuraiga house a set of four electrical-production organs, each located at the tip of one of their main appendages. Each of these are formed from over 8,000 stacked electrocytes. shuraiga electrocytes are formed from modified nervous tissue and produce 0.15v for a total maximum voltage of 1200v. However, the maximum voltage is rarely applied as it is exhausting and potentially harmful. Sustained high currents in excess of 20amp at relatively low voltages are achieved by means of specialized metal-rich tissue at the tips of the appendages. shuraiga can consciously control the rate of output, using lower voltages for non-combat tasks such as navigation and communication. The cells function by pumping positive sodium and potassium ions out of the cell via transport proteins powered by adenosine triphosphate in the same manner as stunfish. Modern shuraiga make extensive use of artificial circuitry to further augment their natural electrical abilities.
 
