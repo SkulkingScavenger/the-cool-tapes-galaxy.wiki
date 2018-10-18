@@ -8,7 +8,7 @@ A list of sentient/pseudo-sentient/generally-interesting species known to inhabi
 <li><a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Shuraiga">Shuraiga</a></li>
 <li><i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Secta">Secta</i></li>
 <li><a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Slikkilli">Slikkilli</a></li>
-<li><a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Pizza-Buddies">Pizza Buddies</a></li>
+<li><a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Pizza-Buddies">Pizza Buddies™</a></li>
 <li><a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Humans">Humans</a></li>
 <li><a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Grognardians">Grognardians</a></li>
 <li><i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Herringers">Herringers</i></li>
