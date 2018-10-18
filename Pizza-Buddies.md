@@ -1,7 +1,7 @@
 <img src="https://skulkingscavenger.github.io/the-cool-tapes-galaxy/content/pizzabuddy.png" alt="pizza buddy"  height="300" width="300" align="right">
 
-**Homeworld**: <i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Pizza World">Pizza World(TM)</i><br>
-**Culture**: <i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Pizza-Bros-(Restaraunt-Chain)">Pizza Bros(TM) Franchise</i><br>
+**Homeworld**: <i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Pizza World">Pizza World™</i><br>
+**Culture**: <i href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Pizza-Bros-(Restaraunt-Chain)">Pizza Bros™ Franchise</i><br>
 **Thermal Regulation**: endotherm<br>
 **Respiration**: oxygen<br>
 **Height**: 90-110 cm<br>
