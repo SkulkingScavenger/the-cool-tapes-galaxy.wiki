@@ -2,6 +2,8 @@ Planets, Planetoids, Major Moons, and other Habitable Masses in the Cool Tapes G
 <ul>
 <li><a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Zakaas">Zakaas</a></li>
 <li><a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Shauraaj">Shauraaj</a></li>
+<li><a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Argatha">Argatha</a></li>
+<li><a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Vrimsh">Vrimsh</a></li>
 <li><a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Placeholderus">Placeholderus</a></li>
 <li><a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Party-Planet">Party Planet</a></li>
 <li><a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Antumbria">Antumbria</a></li>
