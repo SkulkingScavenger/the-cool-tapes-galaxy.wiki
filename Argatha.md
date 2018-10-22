@@ -19,7 +19,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Shuraiga-Clusters">Shuraiga Clusters</a><br>
 
 **Description**
-Argatha III is an unstable ocean planet. It's crust is striated into an outer and inner crust. the outer crust is oxygen rich oceans, the inner crust is formed of water ice. Between them is a subterranean sea of highly toxic sulphur oceans. 
+Argatha III is an unstable ocean planet. It's crust is striated into an outer and inner crust. the outer crust is porous stone covered in oxygen rich oceans, the inner crust is formed of water ice. Between them is a subterranean sea of highly toxic sulphur oceans. The porous outer crust floats atop the inner sea, but fractures at regular intervals, venting high-pressure water from the toxic undersea in deadly geysers. 
 
 
 <a href="https://github.com/SkulkingScavenger/the-cool-tapes-galaxy/wiki/Planets">Back to Planets Home</a>
