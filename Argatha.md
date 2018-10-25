@@ -6,6 +6,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;Minimum: −226°F<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Mean: −82°F<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Maximum: 95°F<br>
+**Surface Gravitational Acceleration** 5.35 m/s^2
 **Surface Pressure:** 11.023 kPa<br>
 **Day Length** 302 earth hours<br>
 **Year Length** 388 earth days<br>
