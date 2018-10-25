@@ -9,7 +9,7 @@
 **Surface Pressure:** 12.042 kPa<br>
 **Day Length** 128 earth hours<br>
 **Year Length** 624 earth days<br>
-**Surface Gravity**: 9.4 m/s^2<br>
+**Surface Gravity**: 8.84 m/s^2<br>
 **Satellites**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Akikirri<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Varr<br>
